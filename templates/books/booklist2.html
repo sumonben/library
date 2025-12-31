@@ -1,0 +1,474 @@
+{% extends 'basepage/basepage.html'%}
+{% load static %}
+{% block content %}
+       
+    </div>
+
+    <input type="hidden" name="is_logged_in" id="is_logged_in" value="0" />
+
+    <input type="hidden" name="is_indivisual_reader" id="is_indivisual_reader" value="0" />
+
+    <!-- </div> -->
+
+    <!-- </div> -->
+
+    <!-- </div> -->
+ <br>
+    <section class="category-section-page">
+      <div class="row m-0">
+        <div class="col-lg-3 col-md-4 col-sm-12 p-0 border-right">
+          <div class="drop-header">
+            <h5>{{type|title}}</h5>
+          </div>
+
+          <div class="btn-section-for-mobile d-none d-d-block">
+            <div class="btn-group">
+              <div class="btn btn-light" id="click_on_view">
+                <i class="fa fa-th-large" aria-hidden="true" id="view_icon"></i>
+              </div>
+
+              <div class="btn btn-light" data-toggle="modal" data-target="#myModal">
+                <i class="fa fa-sort-alpha-asc" aria-hidden="true"></i> Sort by
+              </div>
+
+              <!-- The Modal -->
+
+              <div  >
+                <div class="modal-dialog mx-0 modal-dialog-centered">
+                  <div class="modal-content">
+                    <!-- Modal Header -->
+
+                    <div class="modal-header">
+                      <button type="button" class="reset my-auto btn btn-light" data-dismiss="modal" onclick="reset_short_data()">Reset</button>
+
+                      <h4 class="modal-title m-auto text-white">Sort by</h4>
+
+                      <button type="button" class="btn btn-light my-auto" data-dismiss="modal">Close</button>
+                    </div>
+
+                    <!-- Modal body -->
+
+                    <div class="modal-body p-0">
+                      <div class="drop-header">
+                        <div class="col-sm-12 text-left">
+                          <form>
+                            <!-- <label><b>Sort by:</b></label> -->
+
+                            <div class="custom-control custom-radio custom-control-inline">
+                              <input type="radio" class="custom-control-input radio_botton_filter" name="customRadio" id="customRadio1_mob" value="low-to-high" />
+
+                              <label class="custom-control-label" for="customRadio1_mob">Price Low to High</label>
+                            </div>
+
+                            <div class="custom-control custom-radio custom-control-inline">
+                              <input type="radio" class="custom-control-input radio_botton_filter" name="customRadio" id="customRadio2_mob" value="high-to-low" />
+
+                              <label class="custom-control-label" for="customRadio2_mob">Price High to Low</label>
+                            </div>
+
+                            <div class="custom-control custom-radio custom-control-inline">
+                              <input type="radio" class="custom-control-input radio_botton_filter" name="customRadio" id="customRadio3_mob" value="top-selling" checked="" />
+
+                              <label class="custom-control-label" for="customRadio3_mob">Top Selling</label>
+                            </div>
+
+                            <div class="custom-control custom-radio custom-control-inline">
+                              <input type="radio" class="custom-control-input radio_botton_filter" name="customRadio" id="customRadio4_mob" value="most-viewed" />
+
+                              <label class="custom-control-label" for="customRadio4_mob">Most Viewed</label>
+                            </div>
+
+                            <div class="custom-control custom-radio custom-control-inline">
+                              <input type="radio" class="custom-control-input radio_botton_filter" name="customRadio" id="customRadio5_mob" value="latest" />
+
+                              <label class="custom-control-label" for="customRadio5_mob">Latest</label>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- --- -->
+          
+          <div class="price-cate m-d-none">
+            <div class="col-sm-12 pt-1">
+              <div class="card mt-4 py-2">
+                <div class="header-side-cat text-center">
+                  <h5></h5>
+                </div>
+
+                <section class="range-slider mt-0">
+                    
+            <a href="{% url 'frontpage' %}" class="desk-logo"><img src="{% static 'images/gmrwc_logo.jpg'%}" height="100" data-aos="fade-up-right" /></a>
+
+            <!-- <a href="https://www.ebookselibrary.com" class="mobile-logo"><img src="https://www.ebookselibrary.com/frontend_2/img/small-logo.png" data-aos="fade-up-right"></a> -->
+          
+
+                  <!-- <label class="w-100"> -->
+
+                  <!-- <h5>Price</h5> -->
+
+                  <!-- </label> 
+                  <span class="rangeValues">&#2547; 0 - &#2547; 2500</span>
+
+                  <input value="0" min="0" max="2500" step="0" type="range" />
+
+                  <input value="2500" min="0" max="2500" step="0" type="range" />-->
+                </section>
+
+              <!--  <input type="hidden" id="range_start" value="0" />
+
+                <input type="hidden" id="range_end" value="2500" />
+
+                <input type="hidden" id="page_cat_id" value="1" />
+
+                <input type="hidden" id="page_sub_cat_id" value="1" />
+
+                  <div class="col-sm-12 text-center my-3">
+
+
+              <div class="btn aply-btn" onclick="apply_price_filter()">
+
+
+                 Apply
+
+
+              </div>
+
+
+            </div>  -->
+
+                <div class="col-sm-12 text-center my-2">
+                  <div class="btn btn-outline-light m-auto orange-btn" onclick="apply_price_filter()">Apply Now</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-12">
+              <div class="card py-2">
+                <div class="header-side-cat text-center">
+                  <h5>Book Categories</h5>
+
+                  <div id="vertical-menu" class="my-0 mx-auto w-100">
+                    <ul class="vertical-main-menu">
+                        
+                        <li class="">
+                        <h3><span class="plus">+</span>Department</h3>
+
+                        <ul>
+                          {% for department in departments %}
+                          <li class="sub_active" id="left_side_cat_main_1" onclick="check_cat_main(1)">
+                            <a href="{% url 'showmultiple' 'department' department.id %}">{{department.name}}</a>
+                          </li>
+                         {% endfor %}
+                          
+                          
+                        </ul>
+                      </li>
+
+                      <li class="">
+                        <h3><span class="plus">+</span>Authors</h3>
+
+                        <ul>
+                            {% for author in authors %}
+                          <li class="sub_active" id="left_side_cat_main_1" onclick="check_cat_main(1)">
+                            <a href="{% url 'showmultiple' 'author' author.id %}">{{author.name}}</a>
+                          </li>
+                         {% endfor %}
+                          
+                        </ul>
+                      </li>
+
+                      
+                      <li class="">
+                        <h3><span class="plus">+</span>Categories</h3>
+
+                        <ul>
+                           {% for category in categories %}
+                          <li class="sub_active" id="left_side_cat_main_1" onclick="check_cat_main(1)">
+                            <a href="{% url 'showmultiple' 'category' category.id %}">{{category.name}}</a>
+                          </li>
+                           {% endfor %}
+                         
+                          
+                        </ul>
+                      </li>
+
+                      <li class="">
+                        <h3><span class="plus">+</span>Tags</h3>
+
+                        <ul>
+                          {% for tag in tags %}
+                          <li class="sub_active" id="left_side_cat_main_1" onclick="check_cat_main(1)">
+                            <a href="{% url 'showmultiple' 'tag' tag.id %}">{{tag.name}}</a>
+                          </li>
+                           {% endfor %}
+                         
+                          
+                        </ul>
+                      </li>
+
+                      <li class="">
+                        <h3><span class="plus">+</span>Subjects</h3>
+
+                        <ul>
+                          
+                         {% for subject in subjects %}
+                          <li class="sub_active" id="left_side_cat_main_1" onclick="check_cat_main(1)">
+                            <a href="{% url 'showmultiple' 'subject' subject.id %}">{{subject.name}}</a>
+                          </li>
+                           {% endfor %}
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-12">
+              <div class="card pt-2">
+                <div class="header-side-cat text-center">
+                  <h5>Publishers</h5>
+
+                  <div id="vertical-menu" class="my-0 mx-auto w-100">
+                    <ul class="vertical-main-menu" style="margin-left:15px;">
+                    {% for publisher in publishers %}
+                      <li class="addon_class" id="p_id_list_desktop_18">
+                          <a href="{% url 'showmultiple' 'publisher' publisher.id  %}"><h3>{{publisher.name}}</h3></a>
+                      </li>
+                    {% endfor %}
+                      
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-9 col-md-8 col-sm-12 p-0">
+          <div class="drop-header m-d-none">
+            <div class="col-sm-12 text-left">
+              <form>
+                <label><b>Sort by:</b></label>
+
+                <div class="custom-control custom-radio custom-control-inline">
+                  <input disabled="true" type="radio" class="custom-control-input radio_botton_filter_desktop" name="customRadio_desktop" id="customRadio3" value="top-selling" checked="" />
+
+                  <label class="custom-control-label" for="customRadio3">Top Selling</label>
+                </div>
+
+                <div class="custom-control custom-radio custom-control-inline">
+                  <input disabled="true" type="radio" class="custom-control-input radio_botton_filter_desktop" name="customRadio_desktop" id="customRadio4" value="most-viewed" />
+
+                  <label class="custom-control-label" for="customRadio4">Most Viewed</label>
+                </div>
+
+                <div class="custom-control custom-radio custom-control-inline">
+                  <input disabled="true" type="radio" class="custom-control-input radio_botton_filter_desktop" name="customRadio_desktop" id="customRadio1" value="low-to-high" />
+
+                  <label class="custom-control-label" for="customRadio1">Price Low to High</label>
+                </div>
+
+                <div class="custom-control custom-radio custom-control-inline">
+                  <input disabled="true" type="radio" class="custom-control-input radio_botton_filter_desktop" name="customRadio_desktop" id="customRadio2" value="high-to-low" />
+
+                  <label disabled="true" class="custom-control-label" for="customRadio2">Price High to Low</label>
+                </div>
+
+                <div class="custom-control custom-radio custom-control-inline">
+                  <input disabled="true" type="radio" class="custom-control-input radio_botton_filter_desktop" name="customRadio_desktop" id="customRadio5" value="latest" />
+
+                  <label class="custom-control-label" for="customRadio5">Latest</label>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <span style="display:none;" id="book_loader"><img src="/frontend_2/new_loader.gif" /></span>
+
+          <div id="book_list">
+            <div class="row" id="book_list">
+              <style>
+
+
+    .title_front{
+
+
+  display: inline-block;
+
+
+    width: 100%;
+
+
+    white-space: nowrap;
+
+
+    overflow: hidden !important;
+
+
+    text-overflow: ellipsis;
+
+
+    
+
+
+}
+
+
+ 
+
+
+.crd:nth-child(n+3) {
+
+
+    display:none;
+
+
+}
+
+
+</style>
+
+              <div class="row" id="book_list">
+                  
+                  
+            {% for book in allbooks %}
+                <div class="col-lg-3 col-md-4 col-sm-4 col-xs-12 mt-4 d-flex crd">
+                  <div class="card text-center w-100">
+                    <a href="{{ book.get_absolute_url }}" id="detail_link_556">
+                      <div class="position-relative cat-zoom pt-2">
+                        <span class="cat-zoom-fix"><img class="m-auto" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" alt="{{book.title}}" title="" /></span>
+
+                        <div class="over-lay">
+                          <div class="btn bg-transparent border-white">Read More</div>
+                        </div>
+                      </div>
+
+                      <div class="card-body text-center mb-0 p-2">
+                        <h3 title="{{book.title}}" class="title title_front m-0 p-0 mt-1">
+                          {{book.title}}
+
+                          <!-- Physics <small>First Semes...</small> -->
+
+                          <!-- </small> -->
+                        </h3>
+
+                        <p title="({{book.author.name}})" class="p-0 m-0 authorNameClass">
+                          <small class="title_author">{{book.author.name}}</small>
+                        </p>
+
+                        <span class="fa fa-star"></span>
+
+                        <span class="fa fa-star"></span>
+
+                        <span class="fa fa-star"></span>
+
+                        <span class="fa fa-star"></span>
+
+                        <span class="fa fa-star"></span>
+
+                        <section id="sect_tabset_0_0" aria-labelledby="accordion_tabset_0_0" class="is-open" style="display: block;">
+                          <div class="selling-price d-flex align-items-center justify-conent-center">
+                            <span class="text-dark d-flex align-items-center justify-conent-center text-center mx-auto">
+                             <!-- <strong>Price: <i class=""></i>&#2547;{{book.price}}</strong> <del class="ml-2">
+                                <i class="text-dark-1"><b><i class=""></i>&#2547;{{book.price}}</b></i>
+                              </del>-->
+                            </span>
+                          </div>
+
+                          <div class="save-you mt-0 d-flex align-items-center justify-content-center">
+                            <!--<span class="d-flex align-items-center justify-content-center"><strong>You Save <i class=""></i>&#2547;39</strong></span>
+
+                            <span><div class="btn-outline-light off-btn">15 % off</div></span>-->
+                          </div>
+                        </section>
+
+                        <!-- </a> -->
+                      </div>
+                    </a>
+
+                    <div class="card-footer text-center p-0 pb-3 m-0 bg-transparent border-top-0 booksParentCls">
+                      <div class="btn btn-outline-light m-auto orange-btn" onclick="add_book_to_cart_no_login()">Get It</div>
+                    </div>
+
+                    <!--  -->
+
+                    <!-- <div class="btn btn-outline-light m-auto orange-btn" onclick="add_book_to_cart_no_login()"> -->
+
+                    <!-- Add to cart -->
+
+                    <!-- </div> -->
+
+                    <!--  -->
+                  </div>
+                </div>
+               {% endfor %}
+               
+               <div data-v-3171110e="" class="row py-3 px-4 mx-0">
+          <div class="col-sm-12 col-md-5 px-0">
+              <div role="status" aria-live="polite">Showing {{allbooks.start_index}} to {{allbooks.end_index}} of {{allbooks.paginator.count}} entries</div>
+          </div>
+          <div class="col-sm-12 col-md-7 p-0">
+              <nav aria-label="Page navigation example">
+                    {% if allbooks.has_other_pages %}
+
+                <ul class="pagination">
+                    {% if allbooks.has_previous %}
+                    <li class="page-item">
+                        <a class="page-link" href="?page={{ allpost.previous_page_number }}" aria-label="Previous">
+                            <span aria-hidden="true">&laquo;</span>
+                             <span class="sr-only">Previous</span>
+                        </a>
+                    </li>
+                    {% else %}
+                    <li class="disabled"><span>&laquo;</span></li>
+                    {% endif %}
+                    {% for i in allbooks.paginator.page_range %}
+                      {% if allbooks.number == i %}
+                    
+                    <li class="active"><a class="page-link" href="#">{{ i }}</a></li>
+                    {% else %}
+                    <li class="page-item"><a class="page-link" href="?page={{ i }}">{{ i }}</a></li>
+                    {% endif %}
+                    {% endfor %}
+                    {% if allbooks.has_next %}
+                      <li class="page-item" ><a class="page-link" href="?page={{ allbooks.next_page_number }}" aria-label="Previous">&raquo;</a></li>
+                    {% else %}
+                      <li class="disabled"><span>&raquo;</span></li>
+                    {% endif %}
+                </ul>
+                {% endif %}
+                </nav>
+              
+          </div>                
+        </div>
+      
+
+                <div class="row p-0 m-0 mb-2">
+                  <div class="col-sm-6 d-flex m-auto">
+                    <!-- Showing 1 to 30 of 78 (. Pages) -->
+                  </div>
+
+                  <div class="col-sm-6 d-flex m-auto text-right"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="row"></div>
+    </section>
+  
+        
+{% endblock %}

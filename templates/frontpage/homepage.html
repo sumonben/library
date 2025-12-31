@@ -1,0 +1,897 @@
+{% extends 'basepage/basepage.html'%}
+{% load static %}
+       {% block content %}
+        <div class="carousel-item slide-2" data-interval="2000">
+          <div class="carousel-caption">
+            <div class="container">
+              <div class="row h-100">
+                <div class="col-lg-12 my-auto">
+                  <div class="banner-text">
+                    <a href="#" data-animation="animated fadeInDown" data-toggle="modal" data-target="#myModal" class="animated fadeInDown">Contact Us For Bulk Purchase</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="minimal-bootstrap-carousel" class="carousel slide carousel-fade slider-content-style slider-home-one">
+          
+          <div class="carousel-inner inner2" style="height: 350px;">
+           
+           
+           
+            <div class="carousel-item active slide-1" data-interval="2000">
+              <div class="carousel-caption">
+
+
+                <div class="carousel-section">
+
+                  <div class="container">
+
+
+
+                    <div class="row h-100">
+
+
+
+                      <div class="col-lg-12 my-auto">
+
+
+
+                    <div class="banner-text mt-4">
+
+
+                    <h2 class="display-1 animated fadeInUp" data-animation="animated fadeInUp" data-aos="zoom-in-left" id="headingebel">Welcome  to <span class="efonts"></span><span>Digital<span class="efonts"></span> Library</span></h2>
+
+
+
+                    <div class="owl-carousel owl-theme owl-loaded owl-drag" id="banner-inner-slider">
+
+                    <div class="owl-stage-outer owl-height" style="height: 130px;">
+                             <div class="owl-stage" style="transform: translate3d(-315px, 0px, 0px); transition: all 0s ease 0s; width: 1260px;">
+                        
+                        
+                            <div class="owl-item cloned" style="width: 63.75px; margin-right: 15px;">
+                            <div class="item">
+
+
+
+                          <a href="">
+
+
+
+                              <img class="owl-lazy homeslider2" data-src="https://www.ebookselibrary.com/frontend_2/img/Front23102022.jpg" alt="" src="https://www.ebookselibrary.com/frontend_2/img/Front23102022.jpg" style="opacity: 1;">
+
+
+
+                          </a>
+
+
+
+                      </div></div>
+                      {% for book in books %}
+                      
+                      
+                      
+               
+              
+                              
+                             <div class="owl-item" style="width: 63.75px; margin-right: 15px;">
+                                  <div class="item">
+        
+                                
+                                
+                                
+        
+                                <a href="{{ book.get_absolute_url }}">
+        
+        
+        
+                                      <img class="owl-lazy homeslider2" data-src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" alt="" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" style="opacity: 1;">
+        
+        
+        
+                                 
+        
+                                </a>
+        
+                              </div>
+                              </div> 
+                             {% endfor %}
+        
+
+                      </div>
+                      
+                      
+                     </div>
+                      
+                      <div class="owl-nav">
+                          <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button></div><div class="owl-dots"><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button></div></div>
+
+
+
+                    <img class="mt-50" src="https://www.ebookselibrary.com/frontend_2/images/stan.png" alt="" title="">
+
+                    <!-- <a href="https://www.ebookselibrary.com/top-selling-books/publisher/Pragati-prakashan" data-animation="animated fadeInDown" class="animated fadeInDown">Read More</a>-->
+
+
+                    </div>
+                    </div>
+                  </div>
+
+                  </div>
+                  </div>
+              </div>
+          </div>
+
+
+
+
+        
+        <div class="carousel-item slide-4" data-interval="2000">
+          <div class="carousel-caption">
+              
+            <div class="container">
+              <div class="row" >
+                <div  class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                  <div  class="banner-text">
+                    <h4 style="font-size: 3.25em;" class="display-1 font-weight-bold animated fadeInUp" data-animation="animated fadeInUp">Books Anywhere Anytime</h4>
+
+                    <p class="text-cont animated fadeInUp" data-animation="animated fadeInUp">Carry your world with you</p>
+
+                    <img class="d-none m-d-block" src="https://www.ebookselibrary.com/frontend_2/images/Banner-3 (1).png" />
+
+                    <a href="" data-animation="animated fadeInDown" class="animated fadeInDown">Ebooks for Competitions</a>
+                  </div>
+                </div>
+
+                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 m-auto m-d-none">
+                  <div class="banner-textimg">
+                
+
+                    <img src="https://www.ebookselibrary.com/frontend_2/images/Banner-3 (1).png" />
+                    
+                  </div>
+                </div>
+                
+                
+              </div>
+            </div>
+          </div>
+        </div>
+        
+  <!--      
+       <div class="carousel-item slide-4" data-interval="2000">
+          <div class="carousel-caption">
+              
+    <div class="carousel-section">
+      <div class="conntainer">
+        <div class="row">
+          <div class="col-lg-12">
+            <h2 class="text-center">Our Testimonials</h2>
+          </div>
+
+        
+                  <blockquote class="blockquote text-center">
+                    <p class="test-text mb-0">
+                      <i class="fa fa-quote-left"></i> eBooks eLibrary helped us to transform our offline business into an
+
+                      online book place. This allowed us to reach millions of readers online
+
+                      and as a result, our marketing &amp; sales team are more intertwined and
+
+                      focused on common goals than ever before and now we have deep insight
+
+                      into every step along a consumer's journey.
+                    </p>
+
+                   
+
+                  
+                  </blockquote>
+
+        
+        </div>
+      </div>
+    </div>
+              
+        </div>
+        </div>
+        
+        -->
+        
+        <div class="carousel-item slide-3" data-interval="2000">
+          <div class="carousel-caption">
+            <div class="container">
+              <div class="row h-100" style="background: url({% static 'images/library.png' %})">
+                <div class="col-lg-12 my-auto">
+                  <div  class="banner-text">
+                    <h4 style="font-size: 3.25em;color:red" class="display-1 font-weight-bold text-dark animated fadeInUp" data-animation="animated fadeInUp">Read More Spend Less</h4>
+
+                    <p  class="text-cont text-dark m-mt-3 animated fadeInUp" data-animation="animated fadeInUp" style="color: white;" >Books for every mood and purpose</p>
+
+                    <a href="" data-animation="animated fadeInDown" class="animated fadeInDown">Free Books</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <a class="carousel-control-prev" href="#minimal-bootstrap-carousel" role="button" data-slide="prev">
+        <i class="fa fa-long-arrow-left"></i>
+
+        <span class="sr-only">Previous</span>
+      </a>
+
+      <a class="carousel-control-next" href="#minimal-bootstrap-carousel" role="button" data-slide="next">
+        <i class="fa fa-long-arrow-right"></i>
+
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+
+    <input type="hidden" id="top_selling_book_ids" value="732,149,1315,612,1049,1006,1057,1007,650,549,1056,557,729,1046,1292,1040,1055,981,983,1327" />
+
+
+<!-----------------------Notification----------------------------------->
+    <section class="top-bar-add slide-in-left d-block" id="flash_sale">
+      <div class="col-sm-3">
+        <div class="card d-flex">
+          <div class="d-flex">
+        {% with books|first as book %}
+
+            <div class="mr-2 my-auto d-flex flex-wrap">
+              <img height="80" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" class="" id="flash_img" alt="My Way 5" />
+            </div>
+             
+            <div class="p-0 py-1 col-8 line-height-normle my-auto"><br>
+              <a href="{{ book.get_absolute_url }}" target="_blank"><h6 class="p-0 m-0 ellipse two-lines" ><strong id="flash_title" style="font-family: SolaimanLipi">{{book.title}}</strong></h6></a>
+
+              <p class="authorname text-dark font-s title_front m-0 p-0">
+                <small class="title_author" id="flash_author" style="font-family: SolaimanLipi">{{book.author.name}}</small>
+              </p>
+              {% endwith %}
+              <strong class="p-0 m-0"><small>the Latest Book <i class="fa fa-thumbs-up text-warning" aria-hidden="true"></i></small></strong>
+            </div>
+
+            <button type="button" class="close close-top" data-dismiss="modal" aria-label="Close" onclick="close_flash_sale()"><span aria-hidden="true">×</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 mb-3 mt-4 aos-init aos-animate" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+          <div class="upcome-heading">
+            <h1 class="text-center">Govt. Mujibur Rahman Women's College Digital library</h1>
+          </div>
+
+          <p class="upcomtext">Embark on the journey to travel the world without moving your feet</p>
+        </div>
+      </div>
+    </div>
+<div class="tab-section">
+      <div class="nav-tabs-bg-gradient hidden-xs"></div>
+
+      <div class="tab-strip">&nbsp;</div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="sky-tabs sky-tabs-pos-top-left sky-tabs-anim-flip sky-tabs-response-to-icons" data-aos="zoom-in">
+              <input type="radio" name="sky-tabs" checked="" id="sky-tab1" class="sky-tab-content-1" />
+
+              <label for="sky-tab1"><span><span><i class="icon-bolt"></i>Featured Titles</span></span></label>
+
+              <input type="radio" name="sky-tabs" id="sky-tab2" class="sky-tab-content-2" />
+
+              <label for="sky-tab2"><span><span><i class="icon-picture"></i>Just Arrived</span></span></label>
+
+              <input type="radio" name="sky-tabs" id="sky-tab3" class="sky-tab-content-3" />
+
+              <label for="sky-tab3"><span><span><i class="icon-cogs"></i>Recently Issued</span></span></label>
+
+              <ul>
+                <li class="sky-tab-content-1">
+                  <div class="typography">
+                    <div class="container">
+                      <div class="owl-slider">
+                        <div id="carousel" class="owl-carousel owl-loaded owl-drag">
+                          <div class="owl-stage-outer owl-height" style="height: 190px;">
+                            <div class="owl-stage" style="transform: translate3d(-4668px, 0px, 0px); transition: all 0.8s ease 0s; width: 7782px;">
+                              {% for book in books %}
+                              <div class="owl-item active" style="width: 202.333px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="{{ book.get_absolute_url }}"><img class="owl-lazy homeslider" data-src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" alt="SPEAK WITH CONFIDENCE" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              {% endfor %}
+                              
+                            </div>
+                          </div>
+                          
+                          <div class="owl-nav">
+                            <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                          </div>
+                          <div class="owl-dots">
+                            <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="sky-tab-content-2">
+                  <div class="typography">
+                    <div class="container">
+                      <div class="owl-slider">
+                        <div id="carousel1" class="owl-carousel owl-loaded owl-drag">
+                          <div class="owl-stage-outer owl-height" style="height: 190px;">
+                            <div class="owl-stage" style="transform: translate3d(-10077px, 0px, 0px); transition: all 0.8s ease 0s; width: 16248px;">
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/chemistry/RASAYAN-VIGYAN-–VI,-RASAYANIC-URJA-VIGYAN-TATHA-RE"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1711803799.jpg" alt="RASAYAN VIGYAN –VI, RASAYANIC URJA VIGYAN TATHA REDIO RASAYAN (ASHUTOSH SINGH)" src="http://cdn.ebookselibrary.com/public/images/book_img/1711803799.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              {% for book in books %}
+                              <div class="owl-item active" style="width: 202.333px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="{{ book.get_absolute_url }}"><img class="owl-lazy homeslider" data-src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" alt="SPEAK WITH CONFIDENCE" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              {% endfor %}
+                              <!---
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/non-fiction/ALL-ABOUT-VOLCANOES-1653"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1709704869.jpg" alt="ALL ABOUT VOLCANOES" src="http://cdn.ebookselibrary.com/public/images/book_img/1709704869.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/MINDFUL-MEDITATION-MANTRA-1718"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714042449.jpg" alt="MINDFUL MEDITATION MANTRA" src="http://cdn.ebookselibrary.com/public/images/book_img/1714042449.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/DISCOVER-THE-BETTER-SELF-SECRET-1708"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714031623.jpg" alt="DISCOVER THE BETTER SELF SECRET" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/SUCCESS-TRAITS-1736"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714223137.jpg" alt="SUCCESS TRAITS" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/STRESS-ANNIHILATOR-1735"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714222339.jpg" alt="STRESS ANNIHILATOR" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/REFINE-ONESELF-1727"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714218208.png" alt="REFINE ONESELF" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/story-books/TIMOTHY-COX-WILL-NOT-CHANGE-HIS-SOCKS-1747"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714551416.jpg" alt="TIMOTHY COX WILL NOT CHANGE HIS SOCKS" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/story-books/PINKALICIOUS-1744"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714549772.jpg" alt="PINKALICIOUS" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/story-books/LILLY’S-PURPLE-PLASTIC-PURSE-1743"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714548577.jpg" alt="LILLY’S PURPLE PLASTIC PURSE" /></a>
+                                </div>
+                              </div>---->
+                              
+                            </div>
+                          </div>
+                          <div class="owl-nav">
+                            <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                          </div>
+                          <div class="owl-dots">
+                            <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="sky-tab-content-3">
+                  <div class="typography">
+                    <div class="container">
+                      <div class="owl-slider">
+                        <div id="carousel2" class="owl-carousel owl-loaded owl-drag">
+                          <div class="owl-stage-outer owl-height" style="height: 190px;">
+                            <div class="owl-stage" style="transform: translate3d(-2056px, 0px, 0px); transition: all 0.8s ease 0s; width: 5554px;">
+                            {% for books in issued_books %}
+                              {% for book in books.book.all %} 
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="{{ book.get_absolute_url }}"><img class="owl-lazy homeslider" data-src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" alt="" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              {% endfor %}
+                              {% endfor %}
+                              <!----
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/chemistry/INORGANIC-CHEMISTRY-III-(LUCKNOW-UNIVERSITY)-Nep-V"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712216994.jpg" alt="INORGANIC CHEMISTRY-III (LUCKNOW UNIVERSITY) Nep-VI Sem" src="http://cdn.ebookselibrary.com/public/images/book_img/1712216994.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/chemistry/POLYMER-CHEMISTRY-(LUCKNOW-UNIVERSITY)-NEP--VI-Sem"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712215761.jpg" alt="POLYMER CHEMISTRY (LUCKNOW UNIVERSITY) NEP- VI Sem" src="http://cdn.ebookselibrary.com/public/images/book_img/1712215761.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/zoology/ZOOLOGY-VI,-EVOLUTIONARY-AND-DEVELOPMENTAL-BIOLOGY"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712145395.jpg" alt="ZOOLOGY-VI, EVOLUTIONARY AND DEVELOPMENTAL BIOLOGY" src="http://cdn.ebookselibrary.com/public/images/book_img/1712145395.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/economics/MONEY,-BANKING-AND-INTERNATIONAL-TRADE-1617"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1708673872.jpg" alt="MONEY, BANKING AND INTERNATIONAL TRADE" src="http://cdn.ebookselibrary.com/public/images/book_img/1708673872.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/MORNING-MASTERY-1737"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714368715.jpg" alt="MORNING MASTERY" src="http://cdn.ebookselibrary.com/public/images/book_img/1714368715.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/SELF-CONFIDENCE-MASTERY-1729"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714219697.jpg" alt="SELF CONFIDENCE MASTERY" src="http://cdn.ebookselibrary.com/public/images/book_img/1714219697.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/mathematics/NEW-DIMENSIONS-IN-VEDIC-MATHEMATICS-1504"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1704800086.jpg" alt="NEW DIMENSIONS IN VEDIC MATHEMATICS" src="http://cdn.ebookselibrary.com/public/images/book_img/1704800086.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEARS-NEET-CHATPER-CHEMISTRY-1539"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705473009.jpeg" alt="PRAGATI 36 YEARS NEET CHATPER WISE TOPICWISE SOLVED PAPERS CHEMISTRY" src="http://cdn.ebookselibrary.com/public/images/book_img/1705473009.jpeg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEARS-NEET-CHATPER-WISE-TOPICWISE-SOLVE"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705410165.jpeg" alt="PRAGATI 36 YEARS NEET CHATPER WISE TOPICWISE SOLVED PAPERS PHYSICS" src="http://cdn.ebookselibrary.com/public/images/book_img/1705410165.jpeg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/zoology/ZOOLOGY-VI,-ECOLOGY,-ETHOLOGY,-ENVIRONMENTAL-SCIEN"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705495874.jpg" alt="ZOOLOGY-VI, ECOLOGY, ETHOLOGY, ENVIRONMENTAL SCIENCE &amp; WILD LIFE" src="http://cdn.ebookselibrary.com/public/images/book_img/1705495874.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEAR-NEET-CHAPTER-WISE-TOPICWISE-SOLVED"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1710332311.jpg" alt="PRAGATI 36 YEAR NEET CHAPTER WISE TOPICWISE SOLVED PAPERS BIOLOGY" src="http://cdn.ebookselibrary.com/public/images/book_img/1710332311.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item active" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/non-fiction/ALL-ABOUT-ROCKS-AND-MINERALS-1651"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1709703143.jpg" alt="ALL ABOUT ROCKS AND MINERALS" src="http://cdn.ebookselibrary.com/public/images/book_img/1709703143.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/physics/PHYSICS-VI,-SOLID-STATE-&amp;-NUCLEAR-PHYSICS-(J.N-MAN"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1711804107.jpg" alt="PHYSICS-VI, SOLID STATE &amp; NUCLEAR PHYSICS (J.N MANDEL)" src="http://cdn.ebookselibrary.com/public/images/book_img/1711804107.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/chemistry/INORGANIC-CHEMISTRY-III-(LUCKNOW-UNIVERSITY)-Nep-V"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712216994.jpg" alt="INORGANIC CHEMISTRY-III (LUCKNOW UNIVERSITY) Nep-VI Sem" src="http://cdn.ebookselibrary.com/public/images/book_img/1712216994.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/chemistry/POLYMER-CHEMISTRY-(LUCKNOW-UNIVERSITY)-NEP--VI-Sem"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712215761.jpg" alt="POLYMER CHEMISTRY (LUCKNOW UNIVERSITY) NEP- VI Sem" src="http://cdn.ebookselibrary.com/public/images/book_img/1712215761.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/zoology/ZOOLOGY-VI,-EVOLUTIONARY-AND-DEVELOPMENTAL-BIOLOGY"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1712145395.jpg" alt="ZOOLOGY-VI, EVOLUTIONARY AND DEVELOPMENTAL BIOLOGY" src="http://cdn.ebookselibrary.com/public/images/book_img/1712145395.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/economics/MONEY,-BANKING-AND-INTERNATIONAL-TRADE-1617"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1708673872.jpg" alt="MONEY, BANKING AND INTERNATIONAL TRADE" src="http://cdn.ebookselibrary.com/public/images/book_img/1708673872.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/MORNING-MASTERY-1737"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714368715.jpg" alt="MORNING MASTERY" src="http://cdn.ebookselibrary.com/public/images/book_img/1714368715.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/personality-development/SELF-CONFIDENCE-MASTERY-1729"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1714219697.jpg" alt="SELF CONFIDENCE MASTERY" src="http://cdn.ebookselibrary.com/public/images/book_img/1714219697.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/mathematics/NEW-DIMENSIONS-IN-VEDIC-MATHEMATICS-1504"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1704800086.jpg" alt="NEW DIMENSIONS IN VEDIC MATHEMATICS" src="http://cdn.ebookselibrary.com/public/images/book_img/1704800086.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEARS-NEET-CHATPER-CHEMISTRY-1539"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705473009.jpeg" alt="PRAGATI 36 YEARS NEET CHATPER WISE TOPICWISE SOLVED PAPERS CHEMISTRY" src="http://cdn.ebookselibrary.com/public/images/book_img/1705473009.jpeg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEARS-NEET-CHATPER-WISE-TOPICWISE-SOLVE"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705410165.jpeg" alt="PRAGATI 36 YEARS NEET CHATPER WISE TOPICWISE SOLVED PAPERS PHYSICS" src="http://cdn.ebookselibrary.com/public/images/book_img/1705410165.jpeg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/zoology/ZOOLOGY-VI,-ECOLOGY,-ETHOLOGY,-ENVIRONMENTAL-SCIEN"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1705495874.jpg" alt="ZOOLOGY-VI, ECOLOGY, ETHOLOGY, ENVIRONMENTAL SCIENCE &amp; WILD LIFE" src="http://cdn.ebookselibrary.com/public/images/book_img/1705495874.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="competitions/neet-aipmt/PRAGATI-36-YEAR-NEET-CHAPTER-WISE-TOPICWISE-SOLVED"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1710332311.jpg" alt="PRAGATI 36 YEAR NEET CHAPTER WISE TOPICWISE SOLVED PAPERS BIOLOGY" src="http://cdn.ebookselibrary.com/public/images/book_img/1710332311.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="general/non-fiction/ALL-ABOUT-ROCKS-AND-MINERALS-1651"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1709703143.jpg" alt="ALL ABOUT ROCKS AND MINERALS" src="http://cdn.ebookselibrary.com/public/images/book_img/1709703143.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              <div class="owl-item cloned" style="width: 185.667px; margin-right: 20px;">
+                                <div class="item">
+                                  <a href="higher-education/physics/PHYSICS-VI,-SOLID-STATE-&amp;-NUCLEAR-PHYSICS-(J.N-MAN"><img class="owl-lazy homeslider" data-src="http://cdn.ebookselibrary.com/public/images/book_img/1711804107.jpg" alt="PHYSICS-VI, SOLID STATE &amp; NUCLEAR PHYSICS (J.N MANDEL)" src="http://cdn.ebookselibrary.com/public/images/book_img/1711804107.jpg" style="opacity: 1;" /></a>
+                                </div>
+                              </div>
+                              --->
+                              
+                              
+                              
+                            </div>
+                          </div>
+                          <div class="owl-nav">
+                            <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                          </div>
+                          <div class="owl-dots">
+                            <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- / tabs -->
+
+
+    <div class="upcoming-sect pt-5 pb-5 d-none">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 mb-5" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+            <div class="upcome-heading">
+              <h2 class="text-center">Upcoming Exams</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="public-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 mb-5">
+            <div class="upcome-heading">
+              <h2 class="text-center">Publisher in Demand</h2>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="zoom-in-down">
+            <div class="owl-slider">
+              <div id="carousel3" class="owl-carousel owl-loaded owl-drag">
+                <div class="owl-stage-outer owl-height" style="height: 214px;">
+                  <div class="owl-stage" style="transform: translate3d(-4878px, 0px, 0px); transition: all 0.8s ease 0s; width: 7435px;">
+                    {% for publisher in publishers%}
+                    <div class="owl-item" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <a href="{% url 'showmultiple' 'publisher' publisher.id  %}">
+                          <div class="publ-img">
+                            <img class="owl-lazy" data-src="" alt="" height="200px" src="{%if publisher.image %}{{publisher.image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" style="opacity: 1;" />
+                          </div>
+
+                          <div class="publ-det">
+                            <p class="title_front"  style="font-family: SolaimanLipi" >{{publisher.name}}</p>
+
+                            <span>All Books <i class="fa fa-angle-right" aria-hidden="true"></i></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    {% endfor %}
+                    <div class="owl-item cloned" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <a href="">
+                          <div class="publ-img">
+                            <img class="owl-lazy" data-src="https://www.ebookselibrary.com/images/publisher_logo/1657782333.jpg" alt="" height="200px" src="https://www.ebookselibrary.com/images/publisher_logo/1657782333.jpg" style="opacity: 1;" />
+                          </div>
+
+                          <div class="publ-det">
+                            <p class="title_front">Project Gutenberg</p>
+
+                            <span>All Books <i class="fa fa-angle-right" aria-hidden="true"></i></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="owl-item cloned" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <a href="">
+                          <div class="publ-img">
+                            <img class="owl-lazy" data-src="https://www.ebookselibrary.com/images/publisher_logo/1654846702.jpg" alt="" height="200px" src="https://www.ebookselibrary.com/images/publisher_logo/1654846702.jpg" style="opacity: 1;" />
+                          </div>
+
+                          <div class="publ-det">
+                            <p class="title_front">AISECT Publication, Bhopal</p>
+
+                            <span>All Books <i class="fa fa-angle-right" aria-hidden="true"></i></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="owl-item cloned" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <a href="">
+                          <div class="publ-img">
+                            <img class="owl-lazy" data-src="https://www.ebookselibrary.com/images/publisher_logo/1673076323.jpg" alt="" height="200px" src="https://www.ebookselibrary.com/images/publisher_logo/1673076323.jpg" style="opacity: 1;" />
+                          </div>
+
+                          <div class="publ-det">
+                            <p class="title_front">Jawahar Publishers and Distributors pvt Ltd.</p>
+
+                            <span>All Books <i class="fa fa-angle-right" aria-hidden="true"></i></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="owl-nav">
+                  <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                </div>
+                <div class="owl-dots">
+                  <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="news-section pt-5 pb-5 border-bottom">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 mb-4">
+            <h2 class="text-center">College Publication and Journal</h2>
+          </div>
+          {% for book in publications %}
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12 mb-4">
+            <div class="trend-box border" data-aos="flip-right">
+                <div class="item" style="margin-left: auto;margin-right: auto; width:160px" >
+              <img src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" />
+              </div>
+
+              <p class="pl-3 pr-2"  style="font-family: SolaimanLipi">{{book.short_note}}</p>
+
+              <a href="{{ book.get_absolute_url }}" class="pl-3" style="font-family: SolaimanLipi" target="_blank">আরও দেখুন</a>
+            </div>
+          </div>
+         {% endfor %}
+          <div class="col-lg-12 mt-2">
+            <a class="btn btn-md btn-info float-right" style="font-family: SolaimanLipi" href="/all-blogs">সব দেখুন</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="news-section pt-5 pb-5 border-bottom">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 mb-4">
+            <h2 class="text-center">As Seen On</h2>
+          </div>
+          
+          
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12 mb-4">
+            <div class="trend-box-news" data-aos="flip-right">
+              <img src="{% static 'images/library1.png' %}" style="width:50%;margin-left: -10px;" />
+
+              <p class="pl-3 pr-2 p-section1" style="color: #7d7c7d;">Library of Congress: Library of Congress serves as America's preeminent research library and one of its most integral archives preserving national </p>
+
+              <a href="https://www.loc.gov/" class="pl-3" target="_blank" style="font-weight: 900;"><strong>READ MORE</strong></a>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12 mb-4">
+            <div class="trend-box-news" data-aos="flip-right">
+              <img src="{% static 'images/libray2.png' %}" style="width:100%;margin-left: 11px;" />
+               <br>
+              <p class="pl-3 pr-2 p-section2" style="color: #7d7c7d;">
+                The Library of Trinity College Dublin serves Trinity College. It is a legal deposit or "copyright library", under which, publishers in Ireland must deposit a copy of all their publications there, without charge. It is the only Irish library to hold such rights for works published in the United Kingdom.
+              </p>
+              <br>
+              <a href="https://www.tcd.ie/library/" class="pl-3" target="_blank" style="font-weight: 900;"><strong>READ MORE</strong></a>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12 mb-4">
+            <div class="trend-box-news" data-aos="flip-right">
+              <img src="{% static 'images/library3.jpg' %}" style="width:100px;margin-left: 11px;" />
+
+              <p class="pl-3 pr-2 p-section3" style="color: #7d7c7d;">The British Library is a research library in London that is the national library of the United Kingdom. It is one of the largest libraries in the world. It is estimated to contain between 170 and 200 million items from many countries.</p>
+
+              <a href="https://www.bl.uk/" class="pl-3" target="_blank" style="font-weight: 900;"><strong>READ MORE</strong></a>
+            </div>
+          </div>
+          
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-section mt-5 mb-5">
+      <div class="container">
+        <div class="col-lg-12 mb-4">
+          <h2 class="text-center">FAQ</h2>
+        </div>
+
+        <div class="accordion" id="accordionExample">
+          <div class="card">
+            <div class="card-header" id="headingOne">
+              <h2 class="mb-0"><button type="button" class="btn btn-link acord-sect" data-toggle="collapse" data-target="#collapseOne"><i class="fa fa-plus"></i>Who and how can you be a proud member?</button></h2>
+            </div>
+
+            <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+              <div class="card-body">
+                <p>You don’t need any special hardware or software to read e books purchased from our portal. All you need is your PC, laptop or Mobile. To read books offline you will have to download the free Reader software provided on purchase of any ebook from our portal.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header" id="headingTwo">
+              <h2 class="mb-0"><button type="button" class="btn btn-link acord-sect collapsed" data-toggle="collapse" data-target="#collapseTwo"><i class="fa fa-plus"></i>How can you get books from library? </button></h2>
+            </div>
+
+            <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+              <div class="card-body">
+                <p>The term eBook stands for electronic book. It’s really just a book in digital form. This book can be read on electronic book reading devices, as well as tablets, smartphones, laptops, and desktop computers.</p>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="card">
+            <div class="card-header" id="headingSix">
+              <h2 class="mb-0"><button type="button" class="btn btn-link acord-sect collapsed" data-toggle="collapse" data-target="#collapseSix"><i class="fa fa-plus"></i> What conditions you have to fullfil for borrowing books? </button></h2>
+            </div>
+
+            <div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
+              <div class="card-body">
+                <ul style="list-style: inherit;margin-left:30px;">
+                  <li>Store many books in one device.</li>
+
+                  <li>Read books anywhere anytime.</li>
+
+                  <li>Save storage space.</li>
+
+                  <li>Travel Light. Carry the world of books with you .</li>
+
+                  <li>Quick to download</li>
+
+                  <li>Instantly available worldwide</li>
+
+                  <li>Ebooks library online is free reading platform and ebooks can be download from the website on your device.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="card">
+            <div class="card-header" id="headingeleven">
+              <h2 class="mb-0"><button type="button" class="btn btn-link acord-sect collapsed" data-toggle="collapse" data-target="#collapseeleven"><i class="fa fa-plus"></i>Timely returning of books or paying fine!!</button></h2>
+            </div>
+
+            <div id="collapseeleven" class="collapse" aria-labelledby="headingeleven" data-parent="#accordionExample">
+              <div class="card-body">
+                <p>Sure, you can get NEP 2020 based e books but not pdf's on our portal. We have collaborated with several publishers who publish books as per NEP 2020 syllabus for different universities in different states. You can choose the books which best suit your requirements and cover the NEP 2020 Syllabus of your university. You can purchase these books and read them anytime anywhere even when you are offline.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Start-testimonial -->
+
+    <div class="test-section">
+      <div class="conntainer">
+        <div class="row">
+          <div class="col-lg-12">
+            <h2 class="text-center" style="font-family: SolaimanLipi">অধ্যক্ষ ও উপাধ্যক্ষ মহোদয়ের বাণী</h2>
+          </div>
+
+          <div class="col-lg-12 text-light">
+            <div id="client-testimonial-carousel" class="carousel2 slide" data-ride="carousel" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+              <div class="carousel-inner" role="listbox">
+                <div class="carousel-item text-center p-4 active">
+                  <blockquote class="blockquote text-center">
+                    <p class="test-text mb-0" style="font-family: SolaimanLipi">
+                      <i class="fa fa-quote-left" ></i> উন্নত বিশ্বের সঙ্গে তাল মিলিয়ে বাংলাদেশও আধুনিক শিক্ষা ব্যবস্থাপনার ক্ষেত্রে  ভূমিকা রাখবে বলে আমাদের বিশ্বাস।
+                    </p>
+
+                    <footer class="blockquote-footer" style="font-family: SolaimanLipi">
+                       অধ্যক্ষ<br>
+                       সরকারি মুজিবুর রহমান মহিলা কলেজ, বগুড়া<cite title="Source Title"></cite>
+                    </footer>
+
+                    <!-- Client review stars -->
+
+                    <!-- "fas fa-star" for a full star, "far fa-star" for an empty star, "far fa-star-half-alt" for a half star. -->
+                  </blockquote>
+                </div>
+
+                <div class="carousel-item text-center p-4">
+                  <blockquote class="blockquote text-center">
+                    <p class="test-text mb-0"  style="font-family: SolaimanLipi">
+                      <i class="fa fa-quote-left"></i>শিক্ষার্থীদের মাঝে জাতীয় চেতনা বিকাশের লক্ষ্যে প্রত্যহ (পাবলিক পরীক্ষা এবং সরকারি ছুটির দিন ব্যতীত) &nbsp;সকাল ৯.০০ টায় মহান জাতীয় সংগীতের মাধ্যমে কলেজের একাডেমিক ও প্রশাসনিক কার্যক্রম  হয়েছে।</strong>।  এছাড়াও নানাবিধ কর্মকাণ্ড পরিচালনার জন্য বার্ষিক কর্মসম্পাদন চুক্তি মোতাবেক প্রায় অর্ধ শতাধিক কমিটি সক্রিয় রয়েছে। কলেজকে ইতোমধ্যে ‘গ্রিন ক্যাম্পাস ক্লিন ক্যাম্পাস’ ঘোষণা করা হয়েছে।&nbsp; একাডেমিক কার্যক্রমের পাশাপাশি শিক্ষার্থীরা নানাবিধ সামাজিক সাংস্কৃতিক কর্মকাণ্ডের সঙ্গেও যুক্ত রয়েছে।
+                    </p>
+
+                    <footer class="blockquote-footer"  style="font-family: SolaimanLipi">
+                      উপাধ্যক্ষ  <br>  সরকারি মুজিবুর রহমান মহিলা কলেজ, বগুড়া <cite title="Source Title"></cite>
+                    </footer>
+
+                    <!-- Client review stars -->
+
+                    <!-- "fas fa-star" for a full star, "far fa-star" for an empty star, "far fa-star-half-alt" for a half star. -->
+                  </blockquote>
+                </div>
+
+                
+              </div>
+
+              <ol class="carousel-indicators">
+                <li data-target="#client-testimonial-carousel" data-slide-to="0" class="active"></li>
+
+                <li data-target="#client-testimonial-carousel" data-slide-to="1" class=""></li>
+
+                <li data-target="#client-testimonial-carousel" data-slide-to="2" class=""></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- End-testimonial -->
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+  
+     {% endblock %}
+        

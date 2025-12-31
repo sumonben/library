@@ -1,0 +1,1039 @@
+{% extends 'basepage/basepage.html'%}
+{% load static %}
+{% block content %}
+
+ </div>
+
+    <input type="hidden" name="is_logged_in" id="is_logged_in" value="0" />
+
+    <input type="hidden" name="is_indivisual_reader" id="is_indivisual_reader" value="0" />
+
+    <!-- </div> -->
+
+    <!-- </div> -->
+
+    <!-- </div> -->
+
+ 
+
+    <iframe allow="join-ad-interest-group" data-tagging-id="AW-11011952036" data-load-time="1716636110713" height="0" width="0" src="https://td.doubleclick.net/td/rul/11011952036?random=1716636110705&amp;cv=11&amp;fst=1716636110705&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be45m0v9137892731za200&amp;gcd=13l3l3l3l1&amp;dma=0&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fwww.ebookselibrary.com%2Fbook-detail%2Fcompetitions%2Fiit-jee%2FIIT-JEE-(ADVANCE)-ORGANIC-CHEMISTRY-229%3F_gl%3D1*1ltrrmb*_gcl_au*NDU0NzYzNzg0LjE3MTY2MTgyNjc.*_ga*MjE0MjQ4Mjc1OC4xNzE2NjE4MjY4*_ga_L1JV095RP9*MTcxNjYzMzgxNi4zLjEuMTcxNjYzNjA3NS4wLjAuMA..&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=IIT-JEE%20(ADVANCE)%20ORGANIC%20CHEMISTRY&amp;npa=0&amp;pscdl=label_only_1&amp;auid=454763784.1716618267&amp;uaa=x86&amp;uab=64&amp;uafvl=Google%2520Chrome%3B125.0.6422.77%7CChromium%3B125.0.6422.77%7CNot.A%252FBrand%3B24.0.0.0&amp;uamb=0&amp;uam=&amp;uap=Windows&amp;uapv=15.0.0&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config" style="display: none; visibility: hidden;"></iframe>
+    <section class="easyzoom-section my-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12">
+            <div class="card p-2">
+              <input type="hidden" name="cat_id" id="page_cat_id" value="3" />
+
+              <input type="hidden" name="sub_cat_id" id="sub_cat_id" value="27" />
+
+              <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+
+
+            <div class="m-d-none w-100">
+
+                
+
+                    <div class="tab">
+
+                
+
+                <button class="tablinks active" onclick="openCity(event, '1')"><img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="image-xoom" alt="{{bookdetails.title}}"></button>
+
+               
+
+               
+                
+                
+
+                
+                <button class="tablinks" onclick="openCity(event, '2')"><img src="http://cdn.ebookselibrary.com/public/images/books-gallery/1_1700473725.jpg" class="image-xoom" alt="Image Not Available"></button>
+
+                
+                
+                <button class="tablinks" onclick="openCity(event, '3')"><img src="http://cdn.ebookselibrary.com/public/images/books-gallery/2_1700473725.jpg" class="image-xoom" alt="Image Not Available"></button>
+
+                
+                
+                <button class="tablinks" onclick="openCity(event, '4')"><img src="http://cdn.ebookselibrary.com/public/images/books-gallery/3_1700473725.jpg" class="image-xoom" alt="Image Not Available"></button>
+
+                
+                
+                <button class="tablinks" onclick="openCity(event, '5')"><img src="http://cdn.ebookselibrary.com/public/images/books-gallery/4_1700473725.jpg" class="image-xoom" alt="Image Not Available"></button>
+
+                
+                
+              
+
+               
+              </div>
+
+   
+
+    
+
+        
+
+              <div id="1" class="tabcontent active" style="display: block;">
+
+                <span class="zoom w-100" id="ex1" style="position: relative; overflow: hidden;">
+
+                  <img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="" alt="{{bookdetails.title}}">
+
+                  
+
+                <img role="presentation" alt="" src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="zoomImg" style="position: absolute; top: -33.3438px; left: -123.247px; opacity: 0; width: 338px; height: 450px; border: none; max-width: none; max-height: none;"></span>
+
+              </div>
+
+              
+
+                
+
+
+
+               
+              <div id="2" class="tabcontent" style="display: none;">
+
+                <span class="zoom w-100" id="ex2" style="position: relative; overflow: hidden;">
+
+                  <img src="http://cdn.ebookselibrary.com/public/images/books-gallery/1_1700473725.jpg" class="" alt="Image Not Available">
+
+                  
+
+                <img role="presentation" alt="" src="http://cdn.ebookselibrary.com/public/images/books-gallery/1_1700473725.jpg" class="zoomImg" style="position: absolute; top: 0px; left: 0px; opacity: 0; width: 347px; height: 450px; border: none; max-width: none; max-height: none;"></span>
+
+              </div>
+
+                
+
+
+               
+              <div id="3" class="tabcontent" style="display: none;">
+
+                <span class="zoom w-100" id="ex3" style="position: relative; overflow: hidden;">
+
+                  <img src="http://cdn.ebookselibrary.com/public/images/books-gallery/2_1700473725.jpg" class="" alt="Image Not Available">
+
+                  
+
+                <img role="presentation" alt="" src="http://cdn.ebookselibrary.com/public/images/books-gallery/2_1700473725.jpg" class="zoomImg" style="position: absolute; top: 0px; left: 0px; opacity: 0; width: 346px; height: 450px; border: none; max-width: none; max-height: none;"></span>
+
+              </div>
+
+                
+
+
+               
+              <div id="4" class="tabcontent" style="display: none;">
+
+                <span class="zoom w-100" id="ex4" style="position: relative; overflow: hidden;">
+
+                  <img src="http://cdn.ebookselibrary.com/public/images/books-gallery/3_1700473725.jpg" class="" alt="Image Not Available">
+
+                  
+
+                <img role="presentation" alt="" src="http://cdn.ebookselibrary.com/public/images/books-gallery/3_1700473725.jpg" class="zoomImg" style="position: absolute; top: 0px; left: 0px; opacity: 0; width: 345px; height: 450px; border: none; max-width: none; max-height: none;"></span>
+
+              </div>
+
+                
+
+
+               
+              <div id="5" class="tabcontent" style="display: none;">
+
+                <span class="zoom w-100" id="ex5" style="position: relative; overflow: hidden;">
+
+                  <img src="http://cdn.ebookselibrary.com/public/images/books-gallery/4_1700473725.jpg" class="" alt="Image Not Available">
+
+                  
+
+                <img role="presentation" alt="" src="http://cdn.ebookselibrary.com/public/images/books-gallery/4_1700473725.jpg" class="zoomImg" style="position: absolute; top: 0px; left: 0px; opacity: 0; width: 348px; height: 450px; border: none; max-width: none; max-height: none;"></span>
+
+              </div>
+
+                
+
+
+                  
+
+                
+
+           </div>
+
+           
+
+            <div class="d-none m-d-block w-100">
+
+                  <div class="owl-carousel owl-theme owl-loaded owl-drag" id="mobile-slider-top">
+
+                     
+
+                     
+
+                      
+
+                    
+
+                
+                
+
+                
+                
+
+                
+
+                      
+
+                
+
+                
+
+                
+                
+                
+
+                 
+
+               
+
+                <!--<button class="tablinks" onclick="openCity(event, '3')"><img src="https://www.ebookselibrary.com/images/books-gallery/2_1700473725.jpg"  class="image-xoom" alt="Image Not Available"/></button>-->
+
+                
+
+                
+                
+                
+
+                 
+
+                
+
+                <!--<button class="tablinks" onclick="openCity(event, '4')"><img src="https://www.ebookselibrary.com/images/books-gallery/3_1700473725.jpg"  class="image-xoom" alt="Image Not Available"/></button>-->
+
+                
+
+                
+                
+                
+
+                 
+
+                
+
+                <!--<button class="tablinks" onclick="openCity(event, '5')"><img src="https://www.ebookselibrary.com/images/books-gallery/4_1700473725.jpg"  class="image-xoom" alt="Image Not Available"/></button>-->
+
+                
+
+                
+                
+              
+
+               
+                      
+
+                   
+
+                   
+
+                  <div class="owl-stage-outer"><div class="owl-stage" style="transform: translate3d(0px, 0px, 0px); transition: all 0s ease 0s;"><div class="owl-item"><div class="item">
+
+                      <img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="" alt="Advanced Problems in Physical Chemistry for IIT-JEE">
+
+                    </div></div><div class="owl-item"><div class="item">
+
+                      <img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="" alt="Image Not Available">
+
+                 </div></div><div class="owl-item"><div class="item">
+
+                      <img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="" alt="Image Not Available">
+
+                 </div></div><div class="owl-item"><div class="item">
+
+                      <img src="{% if bookdetails.cover_image %}{{bookdetails.cover_image.url }} {% else %}{% static 'images/no_image.jpg'%}{% endif %}" class="" alt="Image Not Available">
+
+                 </div></div><div class="owl-item"><div class="item">
+
+                      <img src="http://cdn.ebookselibrary.com/public/images/books-gallery/4_1700473725.jpg" class="" alt="Image Not Available">
+
+                 </div></div></div></div><div class="owl-nav disabled"><button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button></div><div class="owl-dots"><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button></div></div>
+
+                </div>
+
+    
+
+       
+
+              <div class="offer text-left">
+
+                <ul class="p-0 m-0">
+
+                  
+
+                  
+
+            
+                  
+
+                   <label class="m-0" id="available_offer" style="display:none"><b>Available offers</b></label> 
+
+                  
+
+                  
+                 
+
+                </ul>
+
+                
+
+                <input type="hidden" id="offer_coupon_number" value="0">
+
+             
+
+                
+                
+
+            
+
+                <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+
+                  <div class="modal-dialog modal-dialog-centered" role="document">
+
+                    <div class="modal-content">
+
+                      <div class="modal-header">
+
+                        <h5 class="modal-title" id="exampleModalLongTitle">
+
+                          Rate this book
+
+                         
+
+                          
+
+                        </h5>
+
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+
+                          <span aria-hidden="true">×</span>
+
+                        </button>
+
+                      </div>
+
+                      <div class="modal-body text-left">
+
+                        <form method="post" name="rating" action="https://www.ebookselibrary.com/rate-the-book">
+
+                          <div class="modal-body text-left">
+
+                        
+
+                            
+
+                            <input type="hidden" name="_token" value="cVn6mHkXBMmZ9LpcgTG2grneGRhGzYIX1rB0nt7e">
+                            
+
+                            <input type="hidden" name="rate_number" value="1" id="rate_number">
+
+                            <input type="hidden" name="book_id" value="1441">
+
+                             <div>
+
+                                <label for="review-text"></label>
+
+                            <small><i class="fa fa-star check_ratting checked" aria-hidden="true" id="check1" onclick="check_ratting(1)"></i></small>
+
+                          <small><i class="fa fa-star check_ratting" aria-hidden="true" id="check2" onclick="check_ratting(2)"></i></small>
+
+                          <small><i class="fa fa-star check_ratting" aria-hidden="true" id="check3" onclick="check_ratting(3)"></i></small>
+
+                          <small><i class="fa fa-star check_ratting" aria-hidden="true" id="check4" onclick="check_ratting(4)"></i></small>
+
+                          <small><i class="fa fa-star check_ratting" aria-hidden="true" id="check5" onclick="check_ratting(5)"></i></small>
+
+                            </div>
+
+                        
+
+                          <label for="review-text">Your review*</label>
+
+                          <textarea rows="5" name="comment" id="review-text"></textarea>
+
+                        
+
+                        <label class="container1 custom-control m-0"><small> Allow EBEL to use, display this review to help other buyers.*</small>
+
+                          <input type="checkbox" class="custom-control-input my_cat_1 " name="cat_id_new[]" id="customCheckbox1_1" value="1" onclick="my_sub_check(1)" checked="" disabled="">
+
+                          <span class="checkmark"></span>
+
+                        </label>
+
+                      </div>
+
+                      <div class="text-left">
+
+                        <button type="submit" class="btn btn-outline-light" style="background-color:#1f5973;color:#ffffff;float:right;">Submit</button>
+
+                      </div>
+
+                      
+
+                      </form>
+
+                        <!--<label class="container1 custom-control m-0"><small>By using this form you agree with the storage and handling this website. Privacy Policy.*</small>-->
+
+                        <!--  <input type="checkbox" class="custom-control-input my_cat_1 " name="cat_id_new[]" id="customCheckbox1_1" value="1" onclick="my_sub_check(1)" checked="">-->
+
+                        <!--  <span class="checkmark"></span>-->
+
+                        <!--</label>-->
+
+                      </div>
+
+                      <div class="modal-footer text-left">
+
+                        <!--<button type="button" class="btn btn-primary">Submit</button>-->
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>  
+
+                
+
+                <!-------------------------------------------------------------------------------------------->
+
+                
+
+                 <div class="modal fade" id="exampleModalCenter_not_genuine_buyer" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+
+                  <div class="modal-dialog modal-dialog-centered" role="document">
+
+                    <div class="modal-content">
+
+                      <div class="modal-header">
+
+                        <h5 class="modal-title" id="exampleModalLongTitle">
+
+                          Rate this book
+
+                         
+
+                          
+
+                        </h5>
+
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+
+                          <span aria-hidden="true">×</span>
+
+                        </button>
+
+                      </div>
+
+                      <div class="modal-body text-left">
+
+                        
+
+                        <h5>Only genuine buyer can rate or review this book </h5>
+
+                        
+
+                      </div>
+
+                      <div class="modal-footer text-left">
+
+                        <!--<button type="button" class="btn btn-primary">Submit</button>-->
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>   
+
+                
+
+              </div>
+
+            </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                  <h3 class="">{{bookdetails.title}}</h3>
+
+                  <ul class="p-0 m-0 reting-show-ul">
+                    <li>
+                      <div class="reting-show">
+                        0.0 <i class="fa fa-star" aria-hidden="true"></i>
+                      </div>
+
+                      <p>0 Ratings</p>
+                    </li>
+
+                    <li>
+                      <p>0 Reviews</p>
+                    </li>
+
+                    <li class="border-0 p-0 m-0">
+                      <!-- <p class="text-dark"><i class="fa fa-eye" aria-hidden="true"></i>2413 Views</p> -->
+
+                      <p class="text-dark">2413 Views</p>
+                    </li>
+                  </ul>
+
+                  <p class="authorname text-dark">
+                    <strong>Author(s):</strong> <small class="">( {{bookdetails.author.name }} )</small>
+                  </p>
+
+                  <p class="authorname text-dark">
+                    <strong>Publisher:</strong> <small class="">( {{bookdetails.publisher.name }} )</small>
+                  </p>
+
+                  <div class="discription text-dark">
+                    <p class="">
+                        {{bookdetails.short_note}}
+                    </p>
+                    <p class="">
+                        {{bookdetails.remarks}}
+                    </p>
+                  </div>
+
+                  <ul id="ac-buy" class="tabs buy-books">
+                    <li rel="tab2"  style="font-weight: bold;">
+                      <a class="btn btn-success" href="{% url 'register' %}">
+                        Borrow
+                       
+                        <span class="">&#2547; 0</span>
+                      </a>
+                    </li>
+                    {% if bookdetails.ebook_file %}
+                    <li rel="tab2"  style="font-weight: bold;">
+                      <a class="btn btn-success" href="{% url 'readebook' bookdetails.id %}">
+                        Read Ebook
+                       
+                        <span class="">PDF</span>
+                      </a>
+                    </li>
+                     {% else %}
+                     <li rel="tab2" class="disabled" style="font-weight: bold;">
+                      <a>
+                        Read Ebook
+                       
+                        <span class="">Feature not available</span>
+                      </a>
+                    </li>
+                    
+                     {% endif %}
+                    <li rel="tab3" class="disabled tab_last" style="font-weight: bold;">
+                      <a>
+                        Download Book
+
+                        <span class="">Feature not available</span>
+                      </a>
+                    </li>
+
+                    <!-- <li rel="tab4">Tab 4</li> -->
+                  </ul>
+
+                  <div id="ac-buy-1" class="tab_container">
+                    <h3 class="d_active tab_drawer_heading" rel="tab1">
+                      <a>
+                        borrow Book
+
+                        <span class=""><i class="" aria-hidden="true"></i>For 15 days &#2547; 0</span>
+                      </a>
+                    </h3>
+
+                    <div id="tab1" class="tab_content" style="display: block;">
+                      <div class="selling-price mt-4">
+                        <span class="text-dark d-flex align-items-center justify-conent-center">
+                          <!--<strong>Price: <i class=""></i>&#2547;{{bookdetails.price}}
+
+                    </strong> <del class="ml-2">
+                            <i class="text-dark-1"><strong><i class=""></i>/&#2547;{{bookdetails.price}}</strong></i>
+                          </del>-->
+                          <span><div class="btn-outline-light off-btn">Available</div></span>
+                        </span>
+                      </div>
+
+                      <!---<div class="save-you mt-2">
+                        <span><strong>You Save <i class=""></i>&#2547; 119.25</strong></span>
+
+                        <span><div class="btn-outline-light off-btn">Available</div></span>
+                      </div>---->
+
+                      <div class="col-sm-12 text-center mt-4">
+                          <a href="{% url 'login' %}" class="btn btn-outline-light m-auto"><i class="fa fa-user" aria-hidden="true"></i>&nbsp;<span>Get It</span></a>
+                        
+                      </div>
+                    </div>
+
+                    <!-- #tab1 -->
+
+                    <h3 class="tab_drawer_heading" rel="tab2">
+                      <a>
+                        Rent Ebook
+
+                        <span class="">Up to 8% off</span>
+                      </a>
+                    </h3>
+
+                    <!-- #tab2 -->
+
+                    <h3 class="tab_drawer_heading" rel="tab3">
+                      <a>
+                        Buy Chapters
+
+                        <span class=""><i class="" aria-hidden="true"></i> &#2547;18</span>
+                      </a>
+                    </h3>
+
+                    <!-- #tab3 -->
+
+                    <!-- <h3 class="tab_drawer_heading" rel="tab4">Tab 4</h3> -->
+
+                    <!-- <div id="tab4" class="tab_content"> -->
+
+                    <!-- <h2>Tab 4 content</h2> -->
+
+                    <!-- <p>Integer ultrices lacus sit amet lorem viverra consequat. Vivamus lacinia interdum sapien non faucibus. Maecenas bibendum, lectus at ultrices viverra, elit magna egestas magna, a adipiscing mauris justo nec eros.</p> -->
+
+                    <!-- </div> -->
+
+                    <!-- #tab4 -->
+                  </div>
+
+                  <!-- .tab_container -->
+                </div>
+              </div>
+            </div>
+
+            <ul class="demo border-top pt-3 at-tabs-when-possible bbq clearfix at-accordion-or-tabs at-tabs" id="item-details" data-tabset-id="tabset_0">
+              <li>
+                <a href="!#tabset_0=0" aria-controls="sect_tabset_0_0" id="accordion_tabset_0_0" aria-expanded="true" class="active"><span class="at-tab-one-pixel-fix-left"></span><span class="at-tab-one-pixel-fix-right"></span>Books Details</a>
+
+                <section id="sect_tabset_0_0" aria-labelledby="accordion_tabset_0_0" class="is-open" style="display: block;">
+                  <div class="discription">
+                    <h3 class="title">{{bookdetails.title}}</h3>
+
+                    <p class="">{{bookdetails.short_note}}</p>
+                  </div>
+
+                  <p class="authorname text-dark">( {{bookdetails.author.name}} )</p>
+
+                  <div class="selling-price">
+                    <span class="selling-price-spen"><b>Category:</b></span>
+                    {% for category in bookdetails.category.all %}
+
+                    <span class="text-dark"><strong>{{category.name}}</strong></span>
+                    {% endfor %}
+                  </div>
+
+                  <div class="selling-price">
+                    <span class="selling-price-spen"><b>ISBN:</b></span>
+
+                    <span class="text-dark"><strong>{{bookdetails.isbn}}</strong></span>
+                  </div>
+
+                  <div class="col-lg-12" data-aos="zoom-in-down">
+            <div class="col-lg-12 mb-5">
+            <div class="upcome-heading">
+              <h2 class="text-center">Related Books</h2>
+            </div>
+          </div>
+
+            <div class="owl-slider">
+              <div id="carousel3" class="owl-carousel owl-loaded owl-drag">
+                <div class="owl-stage-outer owl-height" style="height: 214px;">
+                  <div class="owl-stage" style="transform: translate3d(-4878px, 0px, 0px); transition: all 0.8s ease 0s; width: 7435px;">
+                    {% for book in related_books%}
+                    <div class="owl-item" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <a title="{{book.title}}" href="{{ book.get_absolute_url }}">
+                          <div class="publ-img">
+                            <img class="owl-lazy" data-src="" alt="" height="200px" src="{%if book.cover_image %}{{book.cover_image.url}}{% else %} {% static 'images/no_image.jpg' %}  {% endif %}" style="opacity: 1;" />
+                          </div>
+
+                          <div class="publ-det">
+                            <p  class="title_front">{{book.title}}</p>
+
+                            <span>Show Book <i class="fa fa-angle-right" aria-hidden="true"></i></span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    {% endfor %}
+                    <div class="owl-item cloned" style="width: 212.333px; margin-right: 20px;">
+                      <div class="item item2">
+                        <h1>No Related Books</h1>
+                      </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="owl-nav">
+                  <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                </div>
+                <div class="owl-dots">
+                  <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button><button role="button" class="owl-dot"><span></span></button>
+                </div>
+              </div>
+            </div>
+          
+
+                </section>
+              </li>
+
+              <li>
+                <a href="!#tabset_0=1" aria-controls="sect_tabset_0_1" id="accordion_tabset_0_1" aria-expanded="false"><span class="at-tab-one-pixel-fix-left"></span><span class="at-tab-one-pixel-fix-right"></span>Ratings &amp; Reviews</a>
+
+                <section class="ratingnreviews" id="sect_tabset_0_1" aria-labelledby="accordion_tabset_0_1">
+                  <h3 class="">Ratings &amp; Reviews</h3>
+
+                  <!--  <span class="fa fa-star checked"></span>
+
+                <span class="fa fa-star checked"></span>
+
+                <span class="fa fa-star checked"></span>
+
+                <span class="fa fa-star checked"></span>
+
+                <span class="fa fa-star"></span>
+
+                <p><small>4.1 average based on 254 reviews.</small></p>
+
+                <hr style="border:3px solid #f1f1f1">  -->
+
+                  <div class="row">
+                    <div class="col-sm-2 my-auto text-center">
+                      <h4 class="rating-number m-0">0 <span class="fa fa-star"></span></h4>
+
+                      <p>
+                        <small>0 Ratings &amp;<br />0 Reviews</small>
+                      </p>
+                    </div>
+
+                    <div class="row col-sm-6 align-items-center">
+                      <div class="side">
+                        <div>
+                          5 <span class="fa fa-star"></span>
+                        </div>
+                      </div>
+
+                      <div class="middle">
+                        <div class="bar-container">
+                          <div class="bar-5" style="width:0%"></div>
+                        </div>
+                      </div>
+
+                      <div class="side right">
+                        <div>0</div>
+                      </div>
+
+                      <div class="side">
+                        <div>
+                          4 <span class="fa fa-star"></span>
+                        </div>
+                      </div>
+
+                      <div class="middle">
+                        <div class="bar-container">
+                          <div class="bar-4" style="width:0%"></div>
+                        </div>
+                      </div>
+
+                      <div class="side right">
+                        <div>0</div>
+                      </div>
+
+                      <div class="side">
+                        <div>
+                          3 <span class="fa fa-star"></span>
+                        </div>
+                      </div>
+
+                      <div class="middle">
+                        <div class="bar-container">
+                          <div class="bar-3" style="width:0%"></div>
+                        </div>
+                      </div>
+
+                      <div class="side right">
+                        <div>0</div>
+                      </div>
+
+                      <div class="side">
+                        <div>
+                          2 <span class="fa fa-star"></span>
+                        </div>
+                      </div>
+
+                      <div class="middle">
+                        <div class="bar-container">
+                          <div class="bar-2" style="width:0%"></div>
+                        </div>
+                      </div>
+
+                      <div class="side right">
+                        <div>0</div>
+                      </div>
+
+                      <div class="side">
+                        <div>
+                          1 <span class="fa fa-star"></span>
+                        </div>
+                      </div>
+
+                      <div class="middle">
+                        <div class="bar-container">
+                          <div class="bar-1" style="width:0%"></div>
+                        </div>
+                      </div>
+
+                      <div class="side right">
+                        <div>0</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <hr style="border:1px solid #f1f1f1" />
+
+                  <ul class="p-0 m-0 w-100 d-flex">
+                    <!-- <li class="mr-auto"> -->
+
+                    <!-- <small>Malarvizhi Chinnasamy <i class="fa fa-check-circle" aria-hidden="true"></i> Certifid Buyer, Salem 4 months ago</small> -->
+
+                    <!-- </li> -->
+
+                    <!-- <li class="ml-auto py-1 px-2"> -->
+
+                    <!-- <span class="mr-1"> -->
+
+                    <!-- <i class="fa fa-thumbs-up" aria-hidden="true"></i> 2 -->
+
+                    <!-- </span> -->
+
+                    <!-- <span> -->
+
+                    <!-- <i class="fa fa-thumbs-down" aria-hidden="true"></i> 2 -->
+
+                    <!-- </span> -->
+
+                    <!-- </li> -->
+                  </ul>
+
+                  <ul class="pagination pagination-sm">
+                    <!-- <li class="page-item"><a class="page-link" href="#">Previous</a></li> -->
+
+                    <!-- <li class="page-item"><a class="page-link" href="#">1</a></li> -->
+
+                    <!-- <li class="page-item active"><a class="page-link" href="#">2</a></li> -->
+
+                    <!-- <li class="page-item"><a class="page-link" href="#">3</a></li> -->
+
+                    <!-- <li class="page-item"><a class="page-link" href="#">Next</a></li> -->
+                  </ul>
+                </section>
+              </li>
+
+              <li class="d-none" id="priviewbtn" onclick="add_book_to_cart_no_login()">
+                <a href="!#tabset_0=2" aria-controls="sect_tabset_0_2" id="accordion_tabset_0_2" aria-expanded="false"><span class="at-tab-one-pixel-fix-left"></span><span class="at-tab-one-pixel-fix-right"></span>Preview</a>
+
+                <section id="sect_tabset_0_2" aria-labelledby="accordion_tabset_0_2"></section>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+            <div class="card p-1 fix-hi-pro-slie">
+              <div class="card-header text-center mb-2">
+                <h5 class="title">Recently Added Books</h5>
+              </div>
+
+              <div id="por-slider" class="owl-carousel owl-theme owl-loaded owl-drag">
+                <div class="owl-stage-outer owl-height" style="height: 250px;">
+                  <div class="owl-stage" style="transform: translate3d(-1767px, 0px, 0px); transition: all 0.8s ease 0s; width: 2525px;">
+                
+                   {% for latest_book in latest_books %}
+                    <div class="owl-item" style="width: 121.25px; margin-right: 5px;">
+                      <div class="item">
+                        <a href="{{ latest_book.get_absolute_url }}" id="detail_link_223">
+                          <div class="row border-bottom pb-2 mb-2">
+                            <div class="col-5">
+                              <img src="{%if latest_book.cover_image %}{{latest_book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" class="border-red" alt="{{latest_book.title}}" />
+                            </div>
+
+                            <div class="col-7 pl-0 line-height-normle">
+                              <!-- <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN INORGANIC CHEMISTRY"><strong class="title_front "> A Logical Approach to MODERN INORGANIC CHEMISTRY</strong></h6> -->
+
+                              <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN INORGANIC CHEMISTRY"><small><strong>{{latest_book.title}}</strong></small></h6>
+
+                              <p title="{{latest_book.author.name}}" class="authorname text-dark font-s title_front">
+                                <small class="title_author">{{latest_book.author.name}}</small>
+                              </p>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen"><b><small>Category:</small></b></span> -->
+
+                                <span title="Competitions" class="text-dark title_front"><b><small>Category:</small></b><small class="">Competitions</small></span>
+                              </div>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen m-0"><b><small>ISBN:</small></b></span> -->
+
+                                <span class="text-dark"><small>{{latest_book.publisher.name}}</small></span>
+                              </div>
+                            </div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    {% endfor %}
+                    <div class="owl-item cloned" style="width: 121.25px; margin-right: 5px;">
+                      <div class="item">
+                        <a href="https://www.ebookselibrary.com/book-detail/competitions/iit-jee/A-Logical-Approach-to-MODERN-ORGANIC-CHEMISTRY-224" id="detail_link_224">
+                          <div class="row border-bottom pb-2 mb-2">
+                            <div class="col-5">
+                              <img src="http://cdn.ebookselibrary.com/public/images/book_img/1680607631.jpg" class="border-red" alt="A Logical Approach to MODERN ORGANIC CHEMISTRY" />
+                            </div>
+
+                            <div class="col-7 pl-0 line-height-normle">
+                              <!-- <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN ORGANIC CHEMISTRY"><strong class="title_front "> A Logical Approach to MODERN ORGANIC CHEMISTRY</strong></h6> -->
+
+                              <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN ORGANIC CHEMISTRY"><small><strong>A Logical Approach to MODERN ORGANIC CHEMISTRY</strong></small></h6>
+
+                              <p title="Jagdamba Singh,  S. Anandvardhan" class="authorname text-dark font-s title_front">
+                                <small class="title_author">Jagdamba Singh, S. Anandvardhan</small>
+                              </p>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen"><b><small>Category:</small></b></span> -->
+
+                                <span title="Competitions" class="text-dark title_front"><b><small>Category:</small></b><small class="">Competitions</small></span>
+                              </div>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen m-0"><b><small>ISBN:</small></b></span> -->
+
+                                <span class="text-dark"><small>Pragati prakash</small></span>
+                              </div>
+                            </div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="owl-item cloned" style="width: 121.25px; margin-right: 5px;">
+                      <div class="item">
+                        <a href="https://www.ebookselibrary.com/book-detail/competitions/iit-jee/Advanced-Problems-in-Physical-Chemistry-for-IIT-JE" id="detail_link_1441">
+                          <div class="row border-bottom pb-2 mb-2">
+                            <div class="col-5">
+                              <img src="http://cdn.ebookselibrary.com/public/images/book_img/1700473725.jpg" class="border-red" alt="Advanced Problems in Physical Chemistry for IIT-JEE" />
+                            </div>
+
+                            <div class="col-7 pl-0 line-height-normle">
+                              <!-- <h6 class="p-0 m-0 ellipse two-lines" title="Advanced Problems in Physical Chemistry for IIT-JEE"><strong class="title_front "> Advanced Problems in Physical Chemistry for IIT-JEE</strong></h6> -->
+
+                              <h6 class="p-0 m-0 ellipse two-lines" title="Advanced Problems in Physical Chemistry for IIT-JEE"><small><strong>Advanced Problems in Physical Chemistry for IIT-JEE</strong></small></h6>
+
+                              <p title="Jagdamba Singh, Jaya Singh" class="authorname text-dark font-s title_front">
+                                <small class="title_author">Jagdamba Singh, Jaya Singh</small>
+                              </p>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen"><b><small>Category:</small></b></span> -->
+
+                                <span title="Competitions" class="text-dark title_front"><b><small>Category:</small></b><small class="">Competitions</small></span>
+                              </div>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen m-0"><b><small>ISBN:</small></b></span> -->
+
+                                <span class="text-dark"><small>Pragati prakash</small></span>
+                              </div>
+                            </div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="owl-nav">
+                  <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                </div>
+                <div class="owl-dots">
+                  <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card p-1 fix-hi-pro-slie">
+              <div class="card-header text-center mb-2">
+                <h5 class="title">Hot Selling Books</h5>
+              </div>
+
+              <div id="por-slider-1" class="owl-carousel owl-theme owl-loaded owl-drag">
+                <div class="owl-stage-outer owl-height" style="height: 250px;">
+                  <div class="owl-stage" style="transform: translate3d(-1767px, 0px, 0px); transition: all 0.8s ease 0s; width: 2525px;">
+                    {% for latest_book in latest_books %}
+                    <div class="owl-item" style="width: 121.25px; margin-right: 5px;">
+                      <div class="item">
+                        <a href="{{ latest_book.get_absolute_url }}" id="detail_link_223">
+                          <div class="row border-bottom pb-2 mb-2">
+                            <div class="col-5">
+                              <img src="{%if latest_book.cover_image %}{{latest_book.cover_image.url}}{% else %} {% static 'images/gmrwc_logo.png' %}  {% endif %}" class="border-red" alt="{{latest_book.title}}" />
+                            </div>
+
+                            <div class="col-7 pl-0 line-height-normle">
+                              <!-- <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN INORGANIC CHEMISTRY"><strong class="title_front "> A Logical Approach to MODERN INORGANIC CHEMISTRY</strong></h6> -->
+
+                              <h6 class="p-0 m-0 ellipse two-lines" title="A Logical Approach to MODERN INORGANIC CHEMISTRY"><small><strong>{{latest_book.title}}</strong></small></h6>
+
+                              <p title="{{latest_book.author.name}}" class="authorname text-dark font-s title_front">
+                                <small class="title_author">{{latest_book.author.name}}</small>
+                              </p>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen"><b><small>Category:</small></b></span> -->
+
+                                <span title="Competitions" class="text-dark title_front"><b><small>Category:</small></b><small class="">Competitions</small></span>
+                              </div>
+
+                              <div class="selling-price cat-rece">
+                                <!-- <span class="selling-price-spen m-0"><b><small>ISBN:</small></b></span> -->
+
+                                <span class="text-dark"><small>{{latest_book.publisher.name}}</small></span>
+                              </div>
+                            </div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                    {% endfor %}
+                   
+                    
+                  </div>
+                </div>
+                <div class="owl-nav">
+                  <button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button>
+                </div>
+                <div class="owl-dots">
+                  <button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot"><span></span></button><button role="button" class="owl-dot active"><span></span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <input type="hidden" id="chapter_discount" value="0" />
+
+{% endblock%}

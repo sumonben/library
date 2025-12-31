@@ -1,0 +1,982 @@
+{% load static %}
+
+<style>
+  @font-face {
+    font-family: 'SolaimanLipi';
+    src: url("{% static 'fonts/SolaimanLipi.ttf' %} format('truetype')");
+  }
+</style>
+<style>
+        .header.sticky {
+        -webkit-transform: translateY(-30px);
+        transform: translateY(-30px);
+        box-shadow: 0 -12px 20px 1px #3d7861;
+        background: #FFF;
+    }
+    .top-save {
+         margin: 0 auto;
+        padding: 0;
+        text-align: left;
+        height: 25%;
+    }
+
+    @media only screen and (max-width: 768px){
+      .top-save {
+        margin: 0 auto;
+        padding: 0;
+        text-align: left;
+        height: 10%;
+    } 
+}
+    </style>
+
+<div class="fixed-top"  style="">
+    <div class="top-save" >
+  <div class="top-strip" id="top-strip" style="background-color:#3d7861">
+    <div class="container">
+      <div class="d-flex">
+        <div class="left mr-auto my-auto">
+          <div class="top-left d-flex ml-auto">
+            <!-- 20% cashback for all users | Code: <a href="#" class="pr-1">TESTINST-20</a> <img src="https://www.ebookselibrary.com/frontend_2/img/tag.png" alt="Ebook Library"> -->
+
+            <a href="https://www.gmrwc.edu.bd/" class="mobile-logo m-auto"><img height="30" src="{% static 'images/gmrwc_logo.png' %}" data-aos="fade-up-right" /></a>
+
+            <a class="m-d-none m-auto" href="https://www.gmrwc.edu.bd/">
+              Go to College Website
+
+              <!-- <img src="https://www.ebookselibrary.com/frontend_2/img/clickhere.png" alt="Ebook Library" class="institute_buy heartbeat"> -->
+            </a>
+
+            <a class="m-d-none m-d-block d-none m-auto" href="{% url 'register' %}"><img height="30"  src="{% static 'images/register.png' %}" alt="Ebook Library" class="institute_buy heartbeat" /></a>
+          </div>
+        </div>
+
+        <div class="center mr-auto my-auto">
+          <div class="top-center d-flex ml-auto">
+            <a href="https://www.gmrwc.edu.bd/" class="mobile-logo m-auto" ><img height="30" src="https://www.ebookselibrary.com/frontend_2/img/InstitutionalInquiry.png" class="institute_buy heartbeat" /></a>
+
+            <a href="https://www.gmrwc.edu.bd/" class="m-d-none m-auto"  style="cursor: pointer;color: #ff7f26;
+font-weight: bold;">
+              Institutional Enquiry
+
+              <img src="https://www.ebookselibrary.com/frontend_2/img/clickhere.png" alt="Ebook Library" class="institute_buy heartbeat" />
+            </a>
+          </div>
+        </div>
+
+        <div class="rightide ml-auto my-auto">
+          <div class="top-right">
+            <ul class="border-0 d-flex">
+              <li class="m-auto border-0 d-none m-d-block">
+                <span class="cart-icon" type="submit" id="opensearch"><i class="fa fa-search m-d-block" aria-hidden="true"></i></span>
+              </li>
+
+              <li class="border-0 m-auto">
+                <a href="{% url 'login' %}"><i class="fa fa-user" aria-hidden="true"></i>&nbsp;<span>Login</span></a>
+              </li>
+
+              <li class="border-0 m-d-none m-auto">
+                <a href="{% url 'register' %}"><i class="fa fa-key" aria-hidden="true"></i>&nbsp;<span>Register</span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="midilehead" id="midilehead" >
+    <div class="container">
+      <div class="d-flex">
+        <div class="my-auto mr-auto m-d-none">
+          <div class="logo">
+            <a href="{% url 'frontpage' %}" class="desk-logo"><img src="{% static 'images/c_logo.png'%}" height="70" data-aos="fade-up-right" /></a>
+
+            <!-- <a href="https://www.ebookselibrary.com" class="mobile-logo"><img src="https://www.ebookselibrary.com/frontend_2/img/small-logo.png" data-aos="fade-up-right"></a> -->
+          </div>
+
+          <!-- <div class="logo"> -->
+
+          <!-- <a href="https://www.ebookselibrary.com" class="desk-logo"><img src="https://www.ebookselibrary.com/frontend_2/img/logo_light.png" data-aos="fade-up-right"></a> -->
+
+          <!-- <a href="https://www.ebookselibrary.com" class="mobile-logo"><img src="https://www.ebookselibrary.com/frontend_2/img/small-logo.png" data-aos="fade-up-right"></a> -->
+
+          <!-- </div> -->
+        </div>
+
+        <div id="m-b-show" class="ml-auto my-auto text-right m-d-none position-relative">
+          <form class="d-flex" data-aos="fade-up-left" id="search_from" action="https://www.ebookselibrary.com/search-result" method="post" style="position:relative;">
+            <input type="hidden" name="_token" value="5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT" />
+
+            <div class="kk_LanguageSelect ml-auto m-d-block">
+              <div class="block_wrap clearfix">
+                <div class="btn-group bootstrap-select fill_selectbtn_in own_selectbox" style="width: 100%;">
+                  <div class="dropdown-menu open" role="combobox">
+                    <div class="bs-searchbox">
+                      <input type="text" class="form-control" autocomplete="off" role="textbox" aria-label="Search" />
+                    </div>
+                    <div class="dropdown-menu inner" role="listbox" aria-expanded="false">
+                      <a tabindex="0" class="dropdown-item" data-original-index="1"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">All Categories</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="2"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">Higher Education</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="3"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">Professional Courses</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="4"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">Competitions</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="5"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">School</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="6"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">General</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="7"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">Journals</span><span class="fa fa-check check-mark"></span></span></a><a tabindex="0" class="dropdown-item" data-original-index="8"><span class="dropdown-item-inner" data-tokens="null" role="option" tabindex="0" aria-disabled="false" aria-selected="false"><span class="text">Story Book</span><span class="fa fa-check check-mark"></span></span></a>
+                    </div>
+                  </div>
+                  <select data-size="7" data-live-search="true" class="selectpicker fill_selectbtn_in own_selectbox" name="category" data-title="Category" id="state_list" data-width="100%" tabindex="-98">
+                    <option class="bs-title-option" value="">ক্যাটাগরি</option>
+
+                    <option value="0">All Categories</option>
+
+                    <option value="1">Higher Education</option>
+
+                    <option value="2">Professional Courses</option>
+
+                    <option value="3">Competitions</option>
+
+                    <option value="4">School</option>
+
+                    <option value="5">General</option>
+
+                    <option value="10">Journals</option>
+
+                    <option value="12">Story Book</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- <script language="javascript"> -->
+
+            <!-- CreateHindiTextBox("search_data"); -->
+
+            <!-- </script> -->
+
+            <span role="status" aria-live="polite" class="ui-helper-hidden-accessible"></span><input class="form-control ui-autocomplete-input" type="search" name="search_data" value="" id="search_input" placeholder="Search" aria-label="Search" autocomplete="off" />
+
+            <button class="btn btn-outline-light" type="submit" id="submit_search"><i class="fa fa-search" aria-hidden="true"></i></button>
+          </form>
+
+         <!-- <div class="bg-white d-none m-0 w-100 px-2 text-left border" id="countryList" style="display: none;"></div>
+
+          <div class="language_select m-d-none w-100">
+            <span class="english_lang"><small>Press Ctrl+G to toggle between English &amp; Hindi</small></span>
+          </div>-->
+        </div>
+      </div>
+    </div>
+  </div>
+
+<nav id="nav" class="navbar navbar-expand-lg navbar-dark green-bg pt-1 pb-1">
+    <div class="container-fluid">
+      <div class="col-lg-12">
+        <div class="row bg-color">
+            
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span>
+            <img src="{% static 'images/c_logo.png'%}" height="45" data-aos="fade-up-right" />
+
+            <!-- <a href="https://www.ebookselibrary.com" class="mobile-logo"><img src="https://www.ebookselibrary.com/frontend_2/img/small-logo.png" data-aos="fade-up-right"></a> -->
+</button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold" href="{% url 'frontpage' %}" id="navbarDropdown" role="button"  aria-haspopup="true" aria-expanded="false">&#127968;</a>
+            </li>
+              <li class="nav-item">
+                <a  class="nav-link text-uppercase font-weight-bold dropdown-toggle" style="font-family:SolaimanLipi" href="/higher-education" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">আমাদের সম্পর্কে</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/social-science">Social Science</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/physics">Physics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/chemistry">Chemistry</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/mathematics">Mathematics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/botany">Botany</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/zoology">Zoology</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/law">Law</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/account">Account</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/economics">Economics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/political-science">Political Science</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/philosophy">Philosophy</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/arts">Arts</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/environmental-science">Environmental Science</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/hotel-management">Hotel Management</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/library-science">Library Science</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/medical">Medical</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/research/-edited">Research/ Edited</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/nep-2020-up-books">NEP 2020 UP BOOKS</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/nep-2020-uttarakhand-books">NEP 2020 UTTARAKHAND BOOKS</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/higher-education/nep-2020-mp-books">NEP 2020 MP BOOKS</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="  https://www.ebookselibrary.com/cat_img/1594205109.png              " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/professional-courses" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">স্নাতক পর্যায়</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/engineering">Engineering</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/management">Management</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/ca">CA</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/cfa">CFA</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/company-secretary">Company Secretary</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/icwa">ICWA</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/computers">Computers</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/professional-courses/research/-edited">Research/ Edited</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="  https://www.ebookselibrary.com/cat_img/1594205144.png              " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/competitions" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">বাংলাদেশ বিষয়াবলি</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/railway">Railway</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/banking">Banking</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/upsc">UPSC</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/iit-jee">IIT-JEE</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/neet-aipmt">NEET/AIPMT</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/ias">IAS</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/law-enterance-exam">Law entrance exam</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/state-exams">State Exams</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/ntpc">NTPC</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/nda">NDA</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/olympiad">Olympiad</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/ugc-net">UGC NET</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/current-affairs">Current Affairs</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/teaching-exam">Teaching Exam</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/competitions/study-packages">Study Packages</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="  https://www.ebookselibrary.com/cat_img/1594205165.png              " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/general" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">উপন্যাস</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/fiction">Fiction</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/non-fiction">Non-Fiction</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/puzzles-and-quizzes">Puzzles and Quizzes</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/religious-spritual">Religious/ Spiritual</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/cooking">Cooking</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/enternainment">Entertainment</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/story-books">Story books</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/essay">Essay</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/personality-development">Personality Development</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/career-development">Career Development</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/magazines">Magazines</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/horror">Horror</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/general/others">Others</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="  https://www.ebookselibrary.com/cat_img/1594205202.png              " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/journals" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">এইচএসসি পর্যায়</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/physics">Physics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/chemistry">Chemistry</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/mathematics">Mathematics</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/biology">Biology</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/	
+computers">Computers</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/economics">Economics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/journals/accountancy">Accountancy</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src=" https://dummyimage.com/200x100/ccc/000&amp;text=image+link " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/school" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">গল্প</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/pre-primary">Pre-Primary</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/primary">Primary</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-1">Class 1</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-2">Class 2</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-3">Class 3</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-4">Class 4</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-5">Class 5</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-6">Class 6</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-7">Class 7</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-8">Class 8</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-9">Class 9</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-10">Class 10</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-11">Class 11</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/school/class-12">Class 12</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="  https://www.ebookselibrary.com/cat_img/1593082789.jpg              " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/story-book" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">ইতিহাস বিষয়ক</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/magazine">magazine</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/adventure">Adventure</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/thriller">Thriller</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/mystery">Mystery</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/horror">Horror</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/others">Others</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/bed-time-stories">Bed time stories</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/fairy-tales">Fairy tales</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/folk-tales">Folk Tales</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/short-stories">Short Stories</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/suspense">Suspense</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/moral-stories">Moral Stories</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/others">Others</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/classics">Classics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/hindi-story">Hindi Story</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src=" https://dummyimage.com/200x100/ccc/000&amp;text=image+link " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/story-book" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">বিদেশি ভাষার</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/magazine">magazine</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/adventure">Adventure</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/thriller">Thriller</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/mystery">Mystery</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/horror">Horror</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/others">Others</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/bed-time-stories">Bed time stories</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/fairy-tales">Fairy tales</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/folk-tales">Folk Tales</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/short-stories">Short Stories</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/suspense">Suspense</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/moral-stories">Moral Stories</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/others">Others</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/classics">Classics</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/story-book/hindi-story">Hindi Story</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src=" https://dummyimage.com/200x100/ccc/000&amp;text=image+link " alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-uppercase font-weight-bold dropdown-toggle" href="/free" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">কবিতা</a>
+
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <!-- <span class="text-uppercase text-dark font-weight-bold">Category 2</span> -->
+
+                        <ul class="nav flex-column">
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/free/school">School</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/free/story-book">Story Book</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/free/general">General</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/free/higher-education">Higher Education</a>
+                          </li>
+
+                          <li class="nav-item">
+                            <a class="nav-link active" href="/free/professional-courses">Professional Courses</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+
+                      <div class="col-xl-4 col-lg-4 col-md-6 col-12 border-section">
+                        <a href=""><img src="https://dummyimage.com/200x100/ccc/000&amp;text=image+link" alt="" class="img-fluid" /></a>
+
+                        <p class="text-white">Short image call to action</p>
+                      </div>
+
+                      <!-- /.col-md-4 -->
+                    </div>
+                  </div>
+
+                  <!-- /.container -->
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  </div>
+</div>
+
+<input type="hidden" name="is_logged_in" id="is_logged_in" value="0" />
+
+<input type="hidden" name="is_indivisual_reader" id="is_indivisual_reader" value="0" />
+
+<!-- </div> -->
+
+<!-- </div> -->
+
+<!-- </div> -->
+<script> // When the user scrolls down 50px from the top of the document, resize the header's font size
+    window.onscroll = function() {
+        scrollFunction()
+    };
+
+    function scrollFunction() {
+        if (document.body.scrollTop >= 50 || document.documentElement.scrollTop >= 50) {
+            document.getElementById("top-strip").className = "header sticky";
+            document.getElementById("midilehead").className = "header sticky";
+            document.getElementById("nav").className = "header sticky navbar navbar-expand-lg navbar-dark green-bg pt-1 pb-1";
+
+        } else {
+            document.getElementById("top-strip").className = "top-strip";
+            document.getElementById("midilehead").className = "midilehead";
+            document.getElementById("nav").className = "navbar navbar-expand-lg navbar-dark green-bg pt-1 pb-1";
+
+        }
+    }
+   </script>
+
+

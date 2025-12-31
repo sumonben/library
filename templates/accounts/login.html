@@ -1,0 +1,3217 @@
+{% load static %}
+<html lang="en"><head>
+
+
+    <meta charset="utf-8">
+
+
+  
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+   
+
+
+  <meta name="csrf-token" content="5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT">
+
+
+    <!-- Title -->
+
+
+   <title>GMRWC Elibrary</title>
+
+
+    <meta name="description" content="">
+
+
+   <meta name="keywords" content="">
+
+
+    <link rel="stylesheet" href="https://res.cloudinary.com/dxfq3iotg/raw/upload/v1557239464/easyzoom.css">
+
+
+    <link rel="stylesheet" href="https://www.ebookselibrary.com/admin/bower_components/font-awesome/css/font-awesome.min.css">
+
+
+    <link rel="stylesheet" href="https://www.ebookselibrary.com/frontend_2/css/style.css">
+
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+
+
+      <!-- Bootstrap Css -->
+
+
+      <link rel="stylesheet" href="https://www.ebookselibrary.com/frontend_2/css/bootstrap.min.css">
+
+
+      <!--<link rel="stylesheet" href="https://www.ebookselibrary.com/frontend_2/css/aos.css" />-->
+
+
+      <link rel="stylesheet" href="https://www.ebookselibrary.com/frontend_2/css/owl.carousel.min.css">
+
+
+     <link rel="stylesheet" href="https://www.ebookselibrary.com/frontend_2/css/bootstrap-select.css">
+
+
+     <link rel="icon" href="{% static 'images/gmrwc_logo.png' %}" type="image/gif" sizes="16x16">
+
+
+      <link href="https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&amp;display=swap" rel="stylesheet">
+
+
+      <link href="https://fonts.googleapis.com/css2?family=Kurale&amp;display=swap" rel="stylesheet">
+
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,500;1,700;1,900&amp;display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/frontend_2/jquery.atAccordionOrTabs.min.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/frontend_2/css/chang-theme.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/frontend_2/css/chang-theme-1.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/frontend_2/css/chang-theme-1.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/css/add_book_css.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://www.ebookselibrary.com/frontend_2/css/all-style.css">
+
+
+    <link href="https://www.ebookselibrary.com/frontend_2/css/responsive.css" rel="stylesheet">
+
+
+      <link href="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet">
+
+
+    <script type="text/javascript" async="" src="https://www.gstatic.com/recaptcha/releases/joHA60MeME-PNviL59xVH9zs/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-rT2oxg4iyBQHCBDmO5FKCpCkuhA/D4wr4iso9Mam8l5oD+twbrStu6rkUmnvVmtw"></script><script src="https://www.google.com/recaptcha/api.js"></script>
+
+
+<style>
+
+
+   span#book_loader {
+
+
+/* display: block; */
+
+
+position: fixed;
+
+
+z-index: 999;
+
+
+max-width: 100vw !important;
+
+
+max-height: 100vh !important;
+
+
+left: 0;
+
+
+top: 0;
+
+
+/* opacity: .5; */
+
+
+width: 100%;
+
+
+height: 100%;
+
+
+background-color: rgba(255,255,255,.5);
+
+
+}
+
+
+
+
+
+span#book_loader img {
+
+
+margin: auto;
+
+
+display: flex;
+
+
+align-items: center;
+
+
+justify-content: center;
+
+
+position: absolute;
+
+
+top: 50%;
+
+
+left: 50%;
+
+
+transform: translate(-50%, -50%);
+
+
+}
+
+
+drop-header{    position: inherit !important;}
+
+
+
+
+
+
+
+
+</style>      
+
+
+<style>
+
+
+#minimal-bootstrap-carousel {
+
+
+ margin-top: 0px!important; 
+
+
+position: relative;
+
+
+}
+
+
+
+
+
+.invalid-feedback{
+
+
+
+
+
+display:block!important;
+
+
+}
+
+
+</style>
+
+
+<script type="text/javascript"> 
+
+
+    function preventBack() { 
+
+
+        
+
+
+        window.history.forward();  
+
+
+    } 
+
+
+      
+
+
+    setTimeout("preventBack()", 0); 
+
+
+      
+
+
+    window.onunload = function () { null }; 
+
+
+</script> 
+
+
+</head>
+
+
+<body style="">
+
+
+
+
+
+
+
+      {% include 'components/navfront.html' %}
+
+
+
+
+<section class="easyzoom-section py-5" style="background-image: url('/frontend_2/images/bg_login.png');">
+
+<div class="container">
+
+<div class="row">
+
+  <div class=" mx-auto col-lg-5 col-md-5 col-sm-6 col-xs-12">
+
+    <div class="card p-2">
+
+    
+
+<!--       <div class="alert alert-danger" id="login_response" style="display:none;background-color:#ffffff;color:#000000;">-->
+
+<!--           <a class="close"  style="margin-right: 0px;" onclick="close_alert_box()">×</a>-->
+
+        
+
+<!--         <span id="login_error_message"></span>-->
+
+<!--</div>-->
+
+    
+     
+
+    
+
+
+
+ 
+
+
+  
+
+    
+
+      <div class="card-header text-center text-success">
+
+        <h3 class="title" style="color:#ffffff;">Login</h3>
+
+      </div>
+
+      <div class="card-body m-0">
+
+       <form action="{% url 'login' %}" method="post" id="login_form_submit">
+
+          {% csrf_token %}
+           <div class="form-inline mb-2">
+
+            <button class="btn btn-pos-2"><i class="fa fa-envelope" aria-hidden="true"></i></button>
+
+            <input placeholder="E-Mail:" type="email" class="login-text" name="email" id="login_email" required="" value="" autofocus="">
+
+          </div>
+
+          <div class="form-inline">
+
+            <button class="btn btn-pos-2"><i class="fa fa-lock" aria-hidden="true"></i></button>
+
+            <input placeholder="Password:" type="password" class="border-right-0 login-text pass-text" id="login_password" name="password" value="" required="" autocomplete="off">
+
+            <span class="btn btn-pos-2 btn-pos-left btn-outline-light" onclick="change_password_style()"><i class="fa fa-eye" aria-hidden="true"></i></span>
+
+          
+
+          </div>
+
+          
+
+         <span id="changed_value" style="display:none;">password</span>
+
+
+
+                          
+                        <a class="nav-link" href="" target="_blank">
+
+                                    FORGOT PASSWORD
+
+                                </a>
+                            
+
+                
+
+            <div class="form-check" style="color:#ffffff;">
+
+               
+                                  
+
+                                  
+
+                                   <label class="container1 custom-control m-0 w-100" style="color:#000000;"> 
+
+                            <input type="checkbox" class="custom-control-input my_cat_1 " name="remember" id="remember" value="1" onclick="my_sub_check(1)">
+
+                            <span class="checkmark" for="remember"> </span>Remember Me
+                          </label>    
+
+                            
+
+                                <!--<label class="form-check-label" for="remember" style="color:#000000;">-->
+
+                                <!--    Remember Me-->
+
+                                <!--</label>-->
+
+                                
+
+                         
+
+                                
+
+                                
+
+                                
+
+                            </div>
+
+         
+
+         
+
+          <div class="text-center w-100 d-block">
+
+       <div class="col-sm-12 text-center mt-4">
+
+                <button class="btn btn-outline-light m-auto border-0" type="submit" id="login_submit">
+
+                  Login
+
+                </button>
+
+              </div>
+
+
+
+
+
+        
+
+          </div>
+
+        </form>
+
+        <div class="or-section">
+
+          <!--<span>or</span>-->
+
+        </div>
+
+        <div class="social-buttons-login mt-2">
+
+          <!--<a href="https://www.ebookselibrary.com/redirect">-->
+
+          <!-- <div class="btn border-red btn-outline-light btn-block mx-auto position-relative m-auto mb-2">-->
+
+          <!--    <i class="fa fa-facebook-f"></i>-->
+
+          <!--    Login with Facebook-->
+
+          <!--  </div>-->
+
+          <!--</a>-->
+
+            <!--<a href="https://www.ebookselibrary.com/auth/google">-->
+
+            <!--<div class="btn border-red btn-outline-light btn-block mx-auto position-relative m-auto mb-1">-->
+
+            <!--  <i class="fa fa-google" aria-hidden="true"></i>-->
+
+            <!--  Login with Google-->
+
+            <!--</div>-->
+
+            <!--</a>-->
+
+            <!--<div class="btn border-red btn-outline-light btn-block mx-auto position-relative">-->
+
+            <!--  <i><img src="https://www.ebookselibrary.com/frontend_2/images/Office-for-Windows.png" alt="" title=""></i>-->
+
+            <!--  Login with Office 365-->
+
+            <!--</div>-->
+
+        </div>
+
+        <div class="new-user">
+
+          <p class="p-0 m-0">New User? <a href="{% url 'register' %}" class="nav-link d-inline-block">Register Here</a></p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+            <input type="text" name="last_activity" id="last_activity" value="2024-05-25 14:05:39" style="display:none;">
+
+
+             <input type="text" id="current_time" name="current_time" value="" style="display:none;">
+
+
+              <input type="text" id="session_out_at" name="session_out_at" value="" style="display:none;">
+
+
+              
+
+
+
+
+
+<div class="bottom-footer">
+
+
+<div class="container">
+
+
+<div class="row">
+
+
+<div class="col-lg-12">
+
+
+<p class="text-center">All Rights Reserved Developed <a href="https://www.gmrwc.edu.bd/" class="mobile-logo m-auto"><img height="30" src="{% static 'images/gmrwc_logo.png' %}" data-aos="fade-up-right" /></a> &amp; maintained by <a href="#" class="orange-color">Tarique Sumon(Lecturer ICT)</a></p>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/jquery.min.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/popper.min.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/bootstrap.min.js"></script>
+
+
+
+
+
+
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/bootstrap-select.js"></script>
+
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+
+
+<script>
+
+
+
+
+
+$(document).ready(function () {
+
+
+$('.navbar-light .dmenu').hover(function () {
+
+
+        $(this).find('.sm-menu').first().stop(true, true).slideDown(150);
+
+
+    }, function () {
+
+
+        $(this).find('.sm-menu').first().stop(true, true).slideUp(105)
+
+
+    });
+
+
+}); 
+
+
+ 
+
+
+    $(document).ready(function() {
+
+
+    $(".megamenu").on("click", function(e) {
+
+
+        e.stopPropagation();
+
+
+    });
+
+
+});
+
+
+
+
+
+</script>
+
+
+
+
+
+<script>
+
+
+$(document).ready(function(){
+
+
+  // Add minus icon for collapse element which is open by default
+
+
+  $(".collapse.show").each(function(){
+
+
+    $(this).prev(".card-header").find(".fa").addClass("fa-minus").removeClass("fa-plus");
+
+
+  });
+
+
+  
+
+
+  // Toggle plus minus icon on show hide of collapse element
+
+
+  $(".collapse").on('show.bs.collapse', function(){
+
+
+    $(this).prev(".card-header").find(".fa").removeClass("fa-plus").addClass("fa-minus");
+
+
+  }).on('hide.bs.collapse', function(){
+
+
+    $(this).prev(".card-header").find(".fa").removeClass("fa-minus").addClass("fa-plus");
+
+
+  });
+
+
+});
+
+
+</script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/jquery.atAccordionOrTabs.min.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/jquery.bbq.min.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/jquery.zoom.js"></script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/owl.carousel.min.js"></script>
+
+
+<script>
+
+
+
+
+
+jQuery("#carousel,#carousel1,#carousel2,#carousel3").owlCarousel({
+
+
+autoplay: true,
+
+
+lazyLoad: true,
+
+
+loop: true,
+
+
+margin: 20,
+
+
+/*
+
+
+animateOut: 'fadeOut',
+
+
+animateIn: 'fadeIn',
+
+
+*/
+
+
+responsiveClass: true,
+
+
+autoHeight: true,
+
+
+autoplayTimeout: 7000,
+
+
+smartSpeed: 800,
+
+
+nav: true,
+
+
+responsive: {
+
+
+0: {
+
+
+ items: 1
+
+
+},
+
+
+
+
+
+600: {
+
+
+ items: 3
+
+
+},
+
+
+
+
+
+1024: {
+
+
+ items: 4
+
+
+},
+
+
+
+
+
+1366: {
+
+
+ items: 5
+
+
+}
+
+
+}
+
+
+});
+
+
+     
+
+
+</script>
+
+
+<script src="https://www.ebookselibrary.com/frontend_2/js/highlight.min.js"></script>
+
+
+<!--<script src="https://www.ebookselibrary.com/frontend_2/js/aos.js"></script>-->
+
+
+<!-- <script src="http://localhost:3002/dist/aos.js"></script> -->
+
+
+
+
+
+<script>
+
+
+//   AOS.init({
+
+
+//     easing: 'ease-out-back',
+
+
+//     duration: 1000
+
+
+//   });
+
+
+</script>
+
+
+
+
+
+<script>
+
+
+  hljs.initHighlightingOnLoad();
+
+
+
+
+
+  $('.hero__scroll').on('click', function(e) {
+
+
+    $('html, body').animate({
+
+
+      scrollTop: $(window).height()
+
+
+    }, 1200);
+
+
+  });
+
+
+</script>
+
+
+
+
+
+
+
+
+<script>
+
+
+
+
+
+"use strict"; // Start of use strict
+
+
+(function($) {
+
+
+
+
+
+
+
+
+function bootstrapAnimatedLayer() {
+
+
+
+
+
+    function doAnimations(elems) {
+
+
+        //Cache the animationend event in a variable
+
+
+        var animEndEv = "webkitAnimationEnd animationend";
+
+
+
+
+
+        elems.each(function() {
+
+
+            var $this = $(this),
+
+
+                $animationType = $this.data("animation");
+
+
+            $this.addClass($animationType).one(animEndEv, function() {
+
+
+                $this.removeClass($animationType);
+
+
+            });
+
+
+        });
+
+
+    }
+
+
+
+
+
+    //Variables on page load
+
+
+    var $myCarousel = $("#minimal-bootstrap-carousel"),
+
+
+        $firstAnimatingElems = $myCarousel
+
+
+        .find(".carousel-item:first")
+
+
+        .find("[data-animation ^= 'animated']");
+
+
+
+
+
+    //Initialize carousel
+
+
+    $myCarousel.carousel();
+
+
+
+
+
+    //Animate captions in first slide on page load
+
+
+    doAnimations($firstAnimatingElems);
+
+
+
+
+
+    //Other slides to be animated on carousel slide event
+
+
+    $myCarousel.on("slide.bs.carousel", function(e) {
+
+
+        var $animatingElems = $(e.relatedTarget).find(
+
+
+            "[data-animation ^= 'animated']"
+
+
+        );
+
+
+        doAnimations($animatingElems);
+
+
+    });
+
+
+}
+
+
+
+
+
+bootstrapAnimatedLayer();
+
+
+
+
+
+
+
+
+
+
+
+})(jQuery);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+<script>
+
+
+$(document).ready(function(){
+
+
+  $("#ex1").zoom();
+
+
+  $("#ex2").zoom();
+
+
+  $("#ex3").zoom();
+
+
+  $("#ex4").zoom();
+
+
+  $("#ex5").zoom();
+
+
+  $("#ex6").zoom();
+
+
+});
+
+
+</script>
+
+
+
+
+
+<script type="text/javascript">
+
+
+function openCity(evt, cityName) {
+
+
+// Declare all variables
+
+
+var i, tabcontent, tablinks;
+
+
+
+
+
+// Get all elements with class="tabcontent" and hide them
+
+
+tabcontent = document.getElementsByClassName("tabcontent");
+
+
+for (i = 0; i < tabcontent.length; i++) {
+
+
+tabcontent[i].style.display = "none";
+
+
+}
+
+
+
+
+
+// Get all elements with class="tablinks" and remove the class "active"
+
+
+tablinks = document.getElementsByClassName("tablinks");
+
+
+for (i = 0; i < tablinks.length; i++) {
+
+
+tablinks[i].className = tablinks[i].className.replace(" active", "");
+
+
+}
+
+
+
+
+
+// Show the current tab, and add an "active" class to the link that opened the tab
+
+
+document.getElementById(cityName).style.display = "block";
+
+
+evt.currentTarget.className += " active";
+
+
+}
+
+
+</script>
+
+
+<script type="text/javascript">
+
+
+$('.demo').accordionortabs();
+
+
+</script>
+
+
+<script type="text/javascript">
+
+
+function getVals(){
+
+
+// Get slider values
+
+
+var parent = this.parentNode;
+
+
+var slides = parent.getElementsByTagName("input");
+
+
+var slide1 = parseFloat( slides[0].value );
+
+
+var slide2 = parseFloat( slides[1].value );
+
+
+
+
+
+
+
+
+// Neither slider will clip the other, so make sure we determine which is larger
+
+
+if( slide1 > slide2 ){ var tmp = slide2; slide2 = slide1; slide1 = tmp; }
+
+
+
+
+
+var displayElement = parent.getElementsByClassName("rangeValues")[0];
+
+
+  displayElement.innerHTML = "₹ " + slide1 + "Rs. - ₹ " + slide2 + "Rs.";
+
+
+  
+
+
+  
+
+
+  $('#range_start').val(slide1);
+
+
+  $('#range_end').val(slide2);
+
+
+  
+
+
+}
+
+
+
+
+
+window.onload = function(){
+
+
+// Initialize Sliders
+
+
+var sliderSections = document.getElementsByClassName("range-slider");
+
+
+  for( var x = 0; x < sliderSections.length; x++ ){
+
+
+    var sliders = sliderSections[x].getElementsByTagName("input");
+
+
+    for( var y = 0; y < sliders.length; y++ ){
+
+
+      if( sliders[y].type ==="range" ){
+
+
+        sliders[y].oninput = getVals;
+
+
+        // Manually trigger event first time to display values
+
+
+        sliders[y].oninput();
+
+
+      }
+
+
+    }
+
+
+  }
+
+
+}
+
+
+</script>
+
+
+<script type="text/javascript">
+
+
+$("#vertical-menu h3").click(function () {
+
+
+//Inner 
+
+
+var jqInner = $(this).next();
+
+
+if (jqInner.is(":visible"))
+
+
+{
+
+
+    jqInner.slideUp()
+
+
+    $(this).find('span').html('+');
+
+
+}
+
+
+else
+
+
+{
+
+
+    jqInner.slideDown()
+
+
+    $(this).find('span').html('-');
+
+
+}
+
+
+})
+
+
+</script>
+
+
+<script>
+
+
+
+
+
+function testemail(){
+
+
+  var id = jQuery(this).attr('value');
+
+
+alert(id);
+
+
+
+
+
+  var email=  $(this).val();
+
+
+  var _token = $('input[name="_token"]').val();
+
+
+
+
+
+alert(email);
+
+
+if (validateEmail(email)) {
+
+
+$.ajax({
+
+
+url:"/test/email",
+
+
+method:"POST",
+
+
+data:{email:email,_token:_token},
+
+
+success:function(result)
+
+
+{
+
+
+ 
+
+
+ if(result==1){
+
+
+     $('#email').css("border", "1px solid red"); 
+
+
+     $('.email_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.email_mis').text("(email id already taken)");
+
+
+     $('#email').val(''); 
+
+
+ }else{
+
+
+     $('.email_mis').removeClass("d-block").addClass("d-none");
+
+
+      $('#email').css("border", ""); 
+
+
+      $('.email_mis').text("");
+
+
+ }
+
+
+
+
+
+}
+
+
+
+
+
+});
+
+
+
+
+
+
+
+
+
+
+
+} else {
+
+
+
+
+
+  $('#email').css("border", "1px solid red"); 
+
+
+     $('.email_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.email_mis').text("(In valid Email)");
+
+
+     $('#email').val(''); 
+
+
+
+
+
+
+
+
+}
+
+
+  
+
+
+    
+
+
+
+
+
+}
+
+
+
+function verify_otp(){
+
+$.ajax({
+                /* the route pointing to the post function */
+                url: '/verify-email-otp',
+                type: 'POST',
+                /* send the csrf-token and the input to the controller */
+                data: {_token: '5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT', email:$("#email").val(), otp:$("#email_otp").val()},
+                dataType: 'JSON',
+                /* remind that 'data' is the response of the AjaxController */
+                success: function (response) { 
+                    var res=response.data.status;
+                    var msg=response.data.message;
+                   if(res == false)
+                   {
+                $('#email_otp').css("border", "1px solid red"); 
+                
+                
+                $('.email_otp_mis').removeClass("d-none").addClass("d-block");
+                $('#mobile').attr('disabled',true);
+                
+                $('.email_otp_mis').text(msg);
+                
+                
+                $('#email_otp').val('');     
+                   }
+                   else
+                   {
+                 $('#email_otp').css("border", "1px solid green"); 
+                
+                $('#mobile').attr('disabled',false);
+                $('.email_otp_mis').removeClass("d-none").addClass("d-block");
+                
+                $('.email_otp_mis').css('color', 'green');
+                
+                $('.email_otp_mis').text("OTP has been verified successfully ");
+                   }
+                
+                }
+            });
+
+}
+
+
+function testemail2(){
+
+
+    
+
+
+  var email=  $('#email').val();
+
+
+  var _token = $('input[name="_token"]').val();
+
+
+
+
+
+// alert(email);
+
+
+if (validateEmail(email)) {
+
+
+$.ajax({
+
+
+url:"/test/email",
+
+
+method:"POST",
+
+
+data:{email:email,_token:_token},
+
+
+success:function(result)
+
+
+{
+
+
+ 
+
+
+ if(result==1){
+
+
+     $('#email').css("border", "1px solid red"); 
+
+
+     $('.email_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.email_mis').text("email id already taken");
+
+
+     $('#email').val(''); 
+
+
+ }else{
+
+      $.ajax({
+                /* the route pointing to the post function */
+                url: '/send-email-otp',
+                type: 'POST',
+                /* send the csrf-token and the input to the controller */
+                data: {_token: '5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT', email:$("#email").val()},
+                dataType: 'JSON',
+                /* remind that 'data' is the response of the AjaxController */
+                success: function (response) { 
+                   $('#otpdiv').show();
+                 
+                }
+            });
+     $('.email_mis').removeClass("d-block").addClass("d-none");
+
+
+      $('#email').css("border", ""); 
+
+
+      $('.email_mis').text("");
+
+
+ }
+
+
+
+
+
+}
+
+
+
+
+
+});
+
+
+
+
+
+
+
+
+
+
+
+} else {
+
+
+
+
+
+  $('#email').css("border", "1px solid red"); 
+
+
+     $('.email_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.email_mis').text("(In valid Email)");
+
+
+     $('#email').val(''); 
+
+
+
+
+
+
+
+
+}
+
+
+ 
+
+
+
+
+
+}
+
+
+
+
+
+function validateEmail(email) {
+
+
+var re = /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+
+return re.test(email);
+
+
+}
+
+
+function enterpassword(pas){
+
+
+    
+
+
+    var p=pas.value;
+
+
+    //alert(p);
+var sanitizedText = p.replace(/[^a-zA-Z0-9]/g, '');
+
+            errors = [];
+
+
+if (p.length < 6) {
+
+
+    errors.push("Your password must be at least 6 characters");
+
+
+     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+     $('.mis_pass').text("Your password must be at least 6 characters");
+
+
+     
+
+
+     $('#password').css("border", "1px solid red");
+
+
+}
+
+if (p.length > 15) {
+
+
+    errors.push("Your password must be is less than 15 characters");
+
+
+     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+     $('.mis_pass').text("Max limit 15 characters");
+
+
+     
+
+
+     $('#password').css("border", "1px solid red");
+
+
+}
+
+// if (p !== sanitizedText) {
+
+
+//     errors.push("Your password must be is less than 15 characters");
+
+
+//      $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+//      $('.mis_pass').text("Special characters not allowed");
+
+
+     
+
+
+//      $('#password').css("border", "1px solid red");
+
+
+// }
+
+
+// if (p.search(/[a-z]/) < 0) {
+
+
+//     errors.push("Your password must contain at least one letter in lower case."); 
+
+
+//     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+//     $('.mis_pass').text("Your password must contain at least one letter in lower case.");
+
+
+//      $('#password').css("border", "1px solid red");
+
+
+// }
+
+
+//  if (p.search(/[A-Z]/) < 0) {
+
+
+//     errors.push("Your password must contain at least one letter in upper case."); 
+
+
+//     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+//      $('.mis_pass').text("Your password must contain at least one letter in upper case.");
+
+
+//       $('#password').css("border", "1px solid red");
+
+
+// }
+
+
+//   if (p.search(/[!@#$%^&*+-]/) < 0) {
+
+
+//     errors.push("Your password must contain at least one special character."); 
+
+
+//     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+//     $('.mis_pass').text("Your password must contain at least one special character.");
+
+
+//      $('#password').css("border", "1px solid red");
+
+
+// }
+
+
+// if (p.search(/[0-9]/) < 0) {
+
+
+//     $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+//     $('.mis_pass').text("Your password must contain at least one digit.");
+
+
+//     errors.push("Your password must contain at least one digit.");
+
+
+//      $('#password').css("border", "1px solid red");
+
+
+// }
+
+
+if (errors.length > 0) {
+
+
+   // alert(errors.join("\n"));
+
+
+   $('.mis_pass').removeClass("d-none").addClass("d-block");
+
+
+      $('#password').val('');
+
+
+         return false;
+
+
+}else{
+
+
+    $('.mis_pass').removeClass("d-block").addClass("d-none");
+
+
+    $('.mis_pass').hide();
+
+
+    
+
+
+    $('#password').css('border','');
+
+
+     return true;
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+function change_c_pass(pas){
+
+
+    
+
+
+    var p=pas.value;
+
+
+   
+
+
+            errors = [];
+
+
+if (p.length < 6) {
+
+
+    errors.push("At least 6 characters are required");
+
+
+     $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.c_pass_mis').text("(At least 6 characters are required)");
+
+
+     $('#password-confirm').val('');
+
+
+     $('#password-confirm').css("border", "1px solid red");
+
+
+}
+
+
+if (p.search(/[a-z]/) < 0) {
+
+
+    errors.push("(At least one letter in lower case is required.)"); 
+
+
+    $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+    $('.c_pass_mis').text("(At least one letter in lower case is required.)");
+
+
+    $('#password-confirm').val('');
+
+
+     $('#password-confirm').css("border", "1px solid red");
+
+
+}
+
+
+ if (p.search(/[A-Z]/) < 0) {
+
+
+    errors.push("(At least one letter in upper case is required.)"); 
+
+
+    $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.c_pass_mis').text("(At least one letter in upper case is required.)");
+
+
+     $('#password-confirm').val('');
+
+
+      $('#password-confirm').css("border", "1px solid red");
+
+
+}
+
+
+  if (p.search(/[!@#$%^&*+-]/) < 0) {
+
+
+    errors.push("(At least one special character is required.)"); 
+
+
+    $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+    $('.c_pass_mis').text("(At least one special character is required.)");
+
+
+    $('#password-confirm').val('');
+
+
+     $('#password-confirm').css("border", "1px solid red");
+
+
+}
+
+
+if (p.search(/[0-9]/) < 0) {
+
+
+    $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+    $('.c_pass_mis').text("(At least one digit is required.)");
+
+
+    errors.push("(At least one digit is required.)");
+
+
+    $('#password-confirm').val('');
+
+
+     $('#password-confirm').css("border", "1px solid red");
+
+
+}
+
+
+if (errors.length > 0) {
+
+
+   // alert(errors.join("\n"));
+
+
+   $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+   $('#password-confirm').val('');
+
+
+         return false;
+
+
+}else{
+
+
+    
+
+
+   var new_pass= $('#login_password').val();
+
+
+   var c_pass= $('#password-confirm').val();
+
+
+   
+
+
+  
+
+
+   if(new_pass!=c_pass){
+
+
+      $('.c_pass_mis').removeClass("d-none").addClass("d-block");
+
+
+     $('.c_pass_mis').text("(Confirm Password not Match with New Password)");  
+
+
+     $('#password-confirm').val('');
+
+
+       
+
+
+   }else{
+
+
+        $('.c_pass_mis').removeClass("d-block").addClass("d-none");
+
+
+    $('.c_pass_mis').hide();
+
+
+    
+
+
+    $('#password-confirm').css('border','');
+
+
+     return true;
+
+
+       
+
+
+   }
+
+
+   
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+function verify_mobile_otp(){
+
+$.ajax({
+                /* the route pointing to the post function */
+                url: '/verify-mobile-otp',
+                type: 'POST',
+                /* send the csrf-token and the input to the controller */
+                data: {_token: '5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT', mobile:$("#mobile").val(), otp:$("#mobile_otp").val()},
+                dataType: 'JSON',
+                /* remind that 'data' is the response of the AjaxController */
+                success: function (response) { 
+                    var res=response.data.status;
+                    var msg=response.data.message;
+                  if(res == false)
+                  {
+                     
+                     $('.submitBtn').prop("disabled", true);
+                $('#mobile_otp_mis').css("border", "1px solid red"); 
+                
+                
+                $('.mobile_otp_mis').removeClass("d-none").addClass("d-block");
+                
+                
+                $('.mobile_otp_mis').text(msg);
+                
+                
+                $('#mobile_otp').val('');     
+                  }
+                  else
+                  {
+                      
+                    $('.submitBtn').prop("disabled", false);
+                 $('#mobile_otp').css("border", "1px solid green"); 
+                
+                
+                $('.mobile_otp_mis').removeClass("d-none").addClass("d-block");
+                
+                $('.mobile_otp_mis').css('color', 'green');
+                
+                $('.mobile_otp_mis').text("OTP has been verified successfully ");
+                  }
+                
+                }
+            });
+
+}
+
+
+ function checkmobile(sel)
+
+
+{
+
+
+ // alert(data);
+
+
+var phone_number = sel.value;  
+
+
+ //alert(phone_number);
+
+
+  if(phone_number.length!=10){
+
+
+ $('.message').text('(Mobile no. should be of 10 digits only)');
+
+
+ $('.message').removeClass("d-none").addClass("d-block");
+
+
+ $('.message').show();
+
+
+
+
+
+  $('.mobile').val('');
+
+
+  $('.mobile').css("border", "1px solid red");
+
+
+    
+
+
+}
+else{
+      $('.message').removeClass("d-block").addClass("d-none");
+
+
+  $('.message').hide();
+
+
+  //$('#phone_no').val('');
+
+
+  $('.mobile').css('border','');
+  
+    $.ajax({
+                /* the route pointing to the post function */
+                url: '/send-mobile-otp',
+                type: 'POST',
+                /* send the csrf-token and the input to the controller */
+                data: {_token: '5Nal4ESjYMlHgXA3iFHsUYfFa6AbpNuNSU7RURFT', mobile:phone_number},
+                dataType: 'JSON',
+                /* remind that 'data' is the response of the AjaxController */
+                success: function (response) { 
+                    var res=response.data.status;
+                    if(res == 'success')
+                  {
+                  $('#mobileotpdiv').show();
+                  }
+                  else
+                  {
+                      var msg=response.data.message;
+            $('.message').text(msg);
+            
+            $('.message').removeClass("d-none").addClass("d-block");
+            
+            $('.message').show();
+            
+            $('.mobile').css("border", "1px solid red");    
+                  }
+                 
+                }
+            });
+
+}
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function add_to_cart(book_id){
+
+
+
+
+
+alert('book added to cart');
+
+
+
+
+
+}
+
+
+
+
+
+function check_life_time(){
+
+
+alert('check life time');
+
+
+
+
+
+}
+
+
+function check_one_year(){
+
+
+alert('check one year');
+
+
+
+
+
+}
+
+
+function check_six_month(){
+
+
+alert('check six month');
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function add_book_to_cart_no_login(){
+
+
+
+
+
+alert('Login First then You able to add this book to your cart');
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+$(document).ready(function () {
+
+
+
+
+
+window.setTimeout(function() {
+
+
+$(".alert").fadeTo(1000, 0).slideUp(1000, function(){
+
+
+    $(this).remove(); 
+
+
+});
+
+
+}, 15000);
+
+
+});
+
+
+
+
+
+
+
+
+
+
+
+function apply_price_filter(){
+
+
+ $('#book_loader').css('display','block');
+
+
+var range_start=$('#range_start').val();
+
+
+var range_end=$('#range_end').val();
+
+
+var cat_id=$('#page_cat_id').val();
+
+
+var sub_cat_id=$('#page_sub_cat_id').val();
+
+
+    $.ajaxSetup({
+
+
+headers: {
+
+
+    'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+
+
+}
+
+
+});    
+
+
+
+
+
+$.ajax({
+
+
+url:'/book/price_filter',
+
+
+method:"POST",
+
+
+headers: {'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')},
+
+
+data:{range_start:range_start,range_end:range_end,cat_id:cat_id,sub_cat_id:sub_cat_id},
+
+
+success:function(data)
+
+
+{
+
+
+   $('#book_loader').css('display','none');
+
+
+  $('#book_list').html(data);
+
+
+  
+
+
+}
+
+
+ 
+
+
+});
+
+
+}
+
+
+
+
+
+
+
+
+$(document).ready(function(){
+
+
+    $(".radio_botton_filter").click(function(){
+
+
+        
+
+
+        $('#book_loader').css('display','block');
+
+
+        var radioValue = $("input[name='customRadio']:checked").val();
+
+
+         var cat_id=$('#page_cat_id').val();
+
+
+          var sub_cat_id=$('#page_sub_cat_id').val();
+
+
+        if(radioValue){
+
+
+           
+
+
+$.ajaxSetup({
+
+
+headers: {
+
+
+    'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+
+
+}
+
+
+});    
+
+
+
+
+
+$.ajax({
+
+
+url:'/book/addon_filter',
+
+
+method:"POST",
+
+
+headers: {'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')},
+
+
+data:{radioValue:radioValue,cat_id:cat_id,sub_cat_id:sub_cat_id},
+
+
+success:function(data)
+
+
+{
+
+
+   $('#book_loader').css('display','none');
+
+
+  $('#book_list').html(data);
+
+
+  
+
+
+}
+
+
+ 
+
+
+});   
+
+
+
+
+
+           
+
+
+           
+
+
+           
+
+
+        }
+
+
+    });
+
+
+});
+
+
+
+
+
+
+
+
+function place_order(){
+
+
+    
+
+
+    var total_price=$('#total_price').val();
+
+
+    var tax=$('#tax').val();
+
+
+    var payable=$('#payable').val();
+
+
+    var buyer_id=$('#buyer_id').val();
+
+
+    var cart_ids=$('#cart_id').val();
+
+
+     var coupon_id = $("input[name='coupon_apply']:checked").val();
+
+
+    
+
+
+   $.ajaxSetup({
+
+
+headers: {
+
+
+    'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+
+
+}
+
+
+});    
+
+
+
+
+
+$.ajax({
+
+
+url:'/book/place_order',
+
+
+method:"POST",
+
+
+headers: {'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')},
+
+
+data:{total_price:total_price,tax:tax,payable:payable,buyer_id:buyer_id,cart_ids:cart_ids,coupon_id:coupon_id},
+
+
+success:function(data)
+
+
+{
+
+
+  
+
+
+  alert('ok');
+
+
+//   $('#book_loader').css('display','none');
+
+
+//   $('#book_list').html(data);
+
+
+  
+
+
+}
+
+
+ 
+
+
+});      
+
+
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+}
+
+
+
+
+
+function change_password_style(){
+
+
+    
+
+
+    var changed_value=$('#changed_value').text();
+
+
+    if(changed_value=='password'){
+
+
+        
+
+
+         $('#login_password').prop('type','text');
+
+
+         $('#changed_value').text('text');
+
+
+    }
+
+
+   
+
+
+    if(changed_value=='text'){
+
+
+        
+
+
+         $('#login_password').prop('type','password');
+
+
+         $('#changed_value').text('password');
+
+
+    }
+
+
+}
+
+
+
+
+
+ function change_password_style2(){
+
+
+    
+
+
+    var changed_value=$('#changed_value2').text();
+
+
+    if(changed_value=='password'){
+
+
+        
+
+
+         $('#password').prop('type','text');
+
+
+         $('#changed_value2').text('text');
+
+
+    }
+
+
+   
+
+
+    if(changed_value=='text'){
+
+
+        
+
+
+         $('#password').prop('type','password');
+
+
+         $('#changed_value2').text('password');
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+  <script>
+
+
+    $(document).ready(function(){
+
+
+       $('#btnContactUs').click(function(){
+
+
+           
+
+
+           
+
+
+           var name=$('.name').val();
+
+
+           var email=$('.email').val();
+
+
+           var phone=$('.phone').val();
+
+
+           
+
+
+           var message=$('.comment').val();
+
+
+           
+
+
+           var _token = $('input[name="_token"]').val();
+
+
+           
+
+
+           if(name==''){
+
+
+               alert('Name field is required');
+
+
+           }
+
+
+           else if(email==''){
+
+
+               alert('Email field is required');
+
+
+           }
+
+
+           
+
+
+           else if(message==''){
+
+
+               alert('Message field is required');
+
+
+           }else if (grecaptcha.getResponse() == ""){
+
+
+                alert("Please verify reCaptcha if you are human!");
+
+
+                return false;
+
+
+            }
+
+
+           
+
+
+           else if(!(name=='' || email=='' || message=='' || grecaptcha.getResponse() == "")){
+
+
+               
+
+
+                $('#book_loader').css('display','block');
+
+
+               
+
+
+                $.ajax({
+
+
+                    type: "POST",
+
+
+                    url: "https://www.ebookselibrary.com/submit-enquiry",
+
+
+                    data: { name:name,email:email,message:message,phone:phone, _token:_token},
+
+
+                    cache: false,
+
+
+                    success: function(result){
+
+
+                        
+
+
+                         $('#book_loader').css('display','none');
+
+
+                    alert(result);
+
+
+                      
+
+
+                       location.reload();
+
+
+                    }
+
+
+                    });
+
+
+                    
+
+
+                    
+
+
+           }
+
+
+           
+
+
+       }) ;
+
+
+    });
+
+
+    
+
+
+    $(document).ready(function(){
+
+
+        
+
+
+          
+
+
+         $('#coupon_appied_section').css('display','none');
+
+
+          $('#coupon_title').css('display','none');
+
+
+         $('#applied_coupon_amount').css('display','none');
+
+
+        
+
+
+    });
+
+
+    
+
+
+    
+
+
+      $(document).ready(
+
+
+function() {
+
+
+setInterval(function() {
+
+
+var last_activity= $('#last_activity').val();
+
+
+var newDate = new Date();
+
+
+var year    = newDate.getFullYear();
+
+
+var month   = newDate.getMonth()+1; 
+
+
+var day     = newDate.getDate();
+
+
+var hour    = newDate.getHours();
+
+
+var minute  = newDate.getMinutes();
+
+
+
+
+
+var second  = newDate.getSeconds(); 
+
+
+    if(month.toString().length == 1) {
+
+
+         month = '0'+month;
+
+
+    }
+
+
+    if(day.toString().length == 1) {
+
+
+         day = '0'+day;
+
+
+    }   
+
+
+    if(hour.toString().length == 1) {
+
+
+         hour = '0'+hour;
+
+
+    }
+
+
+    if(minute.toString().length == 1) {
+
+
+         minute = '0'+minute;
+
+
+    }
+
+
+    if(second.toString().length == 1) {
+
+
+         second = '0'+second;
+
+
+    }   
+
+
+    var dateTime = year+'-'+month+'-'+day+' '+hour+':'+minute+':'+second; 
+
+
+    
+
+
+    //var after20_min=year+'-'+month+'-'+day+' '+hour+':'+newminu+':'+second;
+
+
+
+
+
+$('#current_time').val(dateTime);
+
+
+
+
+
+ 
+
+
+ var new_time_full= $('#current_time').val();
+
+
+ 
+
+
+
+
+
+ 
+
+
+var oldDate = new Date(last_activity);
+
+
+var year1     = oldDate.getFullYear();
+
+
+var month1   = oldDate.getMonth()+1; 
+
+
+var day1     = oldDate.getDate();
+
+
+var hour1    = oldDate.getHours();
+
+
+var minute1  = oldDate.getMinutes();
+
+
+var second1  = oldDate.getSeconds(); 
+
+
+
+
+
+var new_minutes=minute1+2;
+
+
+if(month1.toString().length == 1) {
+
+
+         month1 = '0'+month1;
+
+
+    }
+
+
+    if(day1.toString().length == 1) {
+
+
+         day1 = '0'+day1;
+
+
+    }   
+
+
+    if(hour1.toString().length == 1) {
+
+
+         hour1 = '0'+hour1;
+
+
+    }
+
+
+    if(minute1.toString().length == 1) {
+
+
+         minute1 = '0'+minute1;
+
+
+    }
+
+
+    if(second.toString().length == 1) {
+
+
+         second = '0'+second;
+
+
+    }   
+
+
+    
+
+
+    var new_full_time=hour1+':'+minute1+':'+second1;
+
+
+    
+
+
+    var time_after_15_minuts=addMinutes(new_full_time, '45');
+
+
+    
+
+
+ //  alert(time_after_5_minuts);
+
+
+var dateTime = year1+'-'+month1+'-'+day1+' '+time_after_15_minuts; 
+
+
+
+
+
+ $('#session_out_at').val(dateTime);
+
+
+var curtime=$('#current_time').val();
+
+
+if(curtime>dateTime){
+
+
+   
+
+
+window.location.reload(true);
+
+
+}
+
+
+}, 45000);  //Delay here = 5 seconds 
+
+
+});
+
+
+
+
+
+function addMinutes(time, minsToAdd) {
+
+
+function D(J){ return (J<10? '0':'') + J};
+
+
+
+
+
+var piece = time.split(':');
+
+
+
+
+
+var mins = piece[0]*60 + +piece[1] + +minsToAdd;
+
+
+var seconds=piece[2];
+
+
+
+
+
+return D(mins%(24*60)/60 | 0) + ':' + D(mins%60)+':'+ D(seconds);  
+
+
+} 
+
+
+</script>
+
+<script>
+$(document).ready(function(){
+
+
+       $('.user_type').click(function(){
+           var user_type=$("input[name=user_type]:checked").val();
+           if(user_type=='institute')
+           {
+            $('#college_div').show();
+            $("#college_name").prop('required',true);
+           }
+           else
+           {
+           $('#college_div').hide();
+            $("#college_name").prop('required',false);  
+           }
+       });
+       
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>

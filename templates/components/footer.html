@@ -1,0 +1,261 @@
+{% load static %}
+<style>
+  @font-face {
+    font-family: "SolaimanLipi";
+    src: url("{%static 'fonts/SolaimanLipi.ttf' %}") format("truetype");
+}
+a{
+   font-family: SolaimanLipi 
+}
+</style>
+<div class="bottom-sect pt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox"  >
+              <h6>Categories</h6>
+
+              <ul>
+                 {% for category in categories%}
+                <li>
+                  <a style="font-family: SolaimanLipi" href="{% url 'showmultiple' 'category' category.id  %}">{{category.name}}</a>
+                </li>
+                {% endfor %}
+                
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox"  style="font-family: SolaimanLipi">
+              <h6>Departments</h6>
+
+              <ul>
+                 {% for department in departments%}
+                <li>
+                  <a href="{% url 'showmultiple' 'department' department.id  %}">{{department.name}}</a>
+                </li>
+                {% endfor %}
+                
+                
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox">
+              <h6>Authors </h6>
+
+              <ul>
+                 {% for author in authors|slice:":14"%}
+                <li>
+                  <a href="{% url 'showmultiple' 'author' author.id  %}">{{author.name}}</a>
+                </li>
+                {% endfor %}
+                
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="bottombox">
+              <h6>Publishers</h6>
+
+              <ul>
+                 {% for publisher in publishers%}
+                <li>
+                  <a href="{% url 'showmultiple' 'publisher' publisher.id  %}">{{publisher.name}}</a>
+                </li>
+                {% endfor %}
+                
+              </ul>
+            </div>
+                      
+            </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox">
+              <h6>Tags</h6>
+
+              <ul>
+                 {% for tag in tags%}
+                <li>
+                  <a href="{% url 'showmultiple' 'tag' tag.id  %}">{{tag.name}}</a>
+                </li>
+                {% endfor %}
+                
+              </ul>
+            </div>
+
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox">
+              <h6>College Books</h6>
+
+              <ul>
+
+                <li>
+                  <a href="class-11">Class 11</a>
+                </li>
+
+                <li>
+                  <a href="class-12">Class 12</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="bottombox">
+              <h6>Story Book</h6>
+
+              <ul>
+                <li>
+                  <a href="magazine">magazine</a>
+                </li>
+
+                <li>
+                  <a href="adventure">Adventure</a>
+                </li>
+
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="blue-section pt-4 pb-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12">
+            <div class="bottombox">
+              <h6 class="text-dark">Aout us</h6>
+
+              <ul>
+                <li>
+                  <a href="#" class="text-white">E-LIBRARY </a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">Govt. Mujubur Rahman Women's College</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">Fulbaria, Bogura Sadar</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">Bogura</a>
+                </li>
+
+                <!-- <li><a href="#" class="text-white">10th class book</a></li> -->
+
+                <!-- <li><a href="#" class="text-white">10th class book</a></li> -->
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12">
+            <div class="bottombox">
+              <h6 class="text-dark">Link</h6>
+
+              <ul>
+                <li>
+                  <a href="#" class="text-white">Blog</a>
+                </li>
+
+                <li>
+                  <a href="" class="text-white">Contact Us</a>
+                </li>
+
+                <li>
+                  <a href="" class="text-white">Privacy Policy</a>
+                </li>
+
+                <li>
+                  <a href="" class="text-white">Terms and condition</a>
+                </li>
+
+                <li>
+                  <a href="" class="text-white">Delete Account Policy</a>
+                </li>
+
+                <!-- <li><a href="#" class="text-white">10th class book</a></li> -->
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 col-12 d-none">
+            <div class="bottombox">
+              <h6 class="text-dark">My Account</h6>
+
+              <ul>
+                <li>
+                  <a href="#" class="text-white">10th class book</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">10th class book</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">10th class book</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">10th class book</a>
+                </li>
+
+                <li>
+                  <a href="#" class="text-white">10th class book</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 col-12">
+            <div class="bottombox">
+              <h6 class="text-dark">Contact with Us</h6>
+
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.967793340858!2d89.37100291432014!3d24.864949551202805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fc551af65981d1%3A0x79362f623331af76!2sGovt.+Mujibor+Rahman+Mohila+College!5e0!3m2!1sen!2sbd!4v1564982075890!5m2!1sen!2sbd" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+              <ul class="social-icon">
+                <li>
+                  <a href="https://www.facebook.com/" class="text-white" target="_blank"><i class="fa fa-facebook"></i></a>
+                </li>
+
+                <li>
+                  <a href="https://twitter.com/" class="text-white" target="_blank"><i class="fa fa-twitter"></i></a>
+                </li>
+
+                <li>
+                  <a href="https://in.pinterest.com/" class="text-white" target="_blank"><i class="fa fa-pinterest"></i></a>
+                </li>
+
+                <li>
+                  <a href="https://www.linkedin.com/company/" class="text-white" target="_blank"><i class="fa fa-linkedin"></i></a>
+                </li>
+
+                <li>
+                  <a href="https://www.instagram.com/" class="text-white" target="_blank"><i class="fa fa-instagram"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <p class="text-center">
+              All Rights Reserved by Govt. Mujibur Rahman Women's College&nbsp<img src="{% static 'images/gmrwc_logo.png' %}" height="60" >&nbspDeveloped &amp; Maintained by <a href="#" class="orange-color">Tarique Sumon(Lecturer ICT)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>

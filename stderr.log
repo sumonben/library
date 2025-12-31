@@ -1,0 +1,588 @@
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1147][2144199] Child process with pid: 2144208 was killed by signal: 15, core dumped: no
+[UID:1147][2144199] Child process with pid: 2144209 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1147][2144199] Child process with pid: 2145456 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+ModuleNotFoundError: No module named 'django'
+[UID:1147][2144199] Child process with pid: 2145714 was killed by signal: 15, core dumped: no
+[UID:1147][2144199] Child process with pid: 2145713 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1147][2144199] Child process with pid: 2147055 was killed by signal: 15, core dumped: no
+[UID:1147][2144199] Child process with pid: 2147056 was killed by signal: 15, core dumped: no
+<QueryDict: {'csrfmiddlewaretoken': ['Ng6OQrs5AVjqDfVkEVpF9t7TLaTouMyj1ayNpZqY3qPLJdKvXuLI8kazg1wAsbAm'], 'user_type': ['student'], 'name': ['MD SHAMIM'], 'email': ['SHAMIM@gmail.com'], 'phone': ['01753632599'], 'roll': ['2564'], 'library_card_no': ['2536'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['23'], 'password': ['123456'], 'password_confirmation': ['123456']}>
+sumon wrong
+<QueryDict: {'csrfmiddlewaretoken': ['nlpGv9gyQGfH3yVkaJDxGlckiVIYRhssBfRF4HerjbL29wKvtiZAFcf0NMlaPGuv'], 'user_type': ['student'], 'name': ['MD SHAMIM'], 'email': ['hm1988ru@gmail.com'], 'phone': ['01732462112'], 'roll': ['845'], 'library_card_no': ['46623'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['16'], 'password': ['123456'], 'password_confirmation': ['123456']}>
+sumon wrong
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 122, in populate
+    app_config.ready()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/apps.py", line 27, in ready
+    self.module.autodiscover()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/__init__.py", line 24, in autodiscover
+    autodiscover_modules('admin', register_to=site)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/utils/module_loading.py", line 47, in autodiscover_modules
+    import_module('%s.%s' % (app_config.name, module_to_search))
+  File "/opt/alt/python39/lib64/python3.9/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/gmrwcedubd/library2/books/admin.py", line 107, in <module>
+    class UserAdmin(admin.ModelAdmin):
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/decorators.py", line 100, in _model_admin_wrapper
+    admin_site.register(models, admin_class=admin_class)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/sites.py", line 126, in register
+    raise AlreadyRegistered(msg)
+django.contrib.admin.sites.AlreadyRegistered: The model NavElement is already registered with 'books.UserAdmin'.
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3709883] Child process with pid: 3709889 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3709883] Child process with pid: 3709893 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3709883] Child process with pid: 3710163 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 122, in populate
+    app_config.ready()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/apps.py", line 27, in ready
+    self.module.autodiscover()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/__init__.py", line 24, in autodiscover
+    autodiscover_modules('admin', register_to=site)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/utils/module_loading.py", line 47, in autodiscover_modules
+    import_module('%s.%s' % (app_config.name, module_to_search))
+  File "/opt/alt/python39/lib64/python3.9/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/gmrwcedubd/library2/books/admin.py", line 107, in <module>
+    class UserAdmin(admin.ModelAdmin):
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/decorators.py", line 100, in _model_admin_wrapper
+    admin_site.register(models, admin_class=admin_class)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/sites.py", line 126, in register
+    raise AlreadyRegistered(msg)
+django.contrib.admin.sites.AlreadyRegistered: The model NavElement is already registered with 'books.UserAdmin'.
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3710171 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+Traceback (most recent call last):
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3711288 was killed by signal: 15, core dumped: no
+[UID:1147][3710164] Child process with pid: 3711290 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+[UID:1147][3710164] Child process with pid: 3711558 was killed by signal: 15, core dumped: no
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3711559 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712408 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712590 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712650 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712748 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712749 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712835 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3712994 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713024 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713115 was killed by signal: 15, core dumped: no
+[UID:1147][3710164] Child process with pid: 3713116 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713632 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713800 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713862 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+Traceback (most recent call last):
+  File "/home/gmrwcedubd/library2/passenger_wsgi.py", line 7, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    from library.wsgi import application
+  File "/home/gmrwcedubd/library2/library/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    application = get_wsgi_application()
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    django.setup(set_prefix=False)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1147][3710164] Child process with pid: 3713956 was killed by signal: 15, core dumped: no
+[UID:1147][3710164] Child process with pid: 3713957 was killed by signal: 15, core dumped: no
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+<QueryDict: {'csrfmiddlewaretoken': ['0HmaiZMqadqmUVvkXJ18P8Mt2p1cXwNgi1acHaJvG036LKzONj7MdGcspumQmqrz'], 'user_type': ['student'], 'name': ['ahsan habib'], 'email': ['th263985@gmail.com'], 'phone': ['01784563955'], 'roll': ['65988'], 'library_card_no': ['256698'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['5'], 'password': ['asdf1234'], 'password_confirmation': ['asdf1234']}>
+sumon hello
+{'name': 'ahsan habib', 'phone': '01784563955', 'user_type': 'student', 'email_is_verified': False}
+Student Profile
+[UID:1147][1317412] Child process with pid: 1317421 was killed by signal: 15, core dumped: no
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+<QueryDict: {'csrfmiddlewaretoken': ['UKGmkClA6FFwlBpZNYfARmYSGVwAP3E5TovWVN373NkxlMMWex3Th2MpS5Ekqha6'], 'user_type': ['student'], 'name': ['mst. Nipa Khatun'], 'email': ['h145@gmail.com'], 'phone': ['01313541456'], 'roll': ['242267'], 'library_card_no': ['5642'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['1'], 'password': ['1235223'], 'password_confirmation': ['1235223']}>
+sumon hello
+{'name': 'mst. Nipa Khatun', 'phone': '01313541456', 'user_type': 'student', 'email_is_verified': False}
+<QueryDict: {'csrfmiddlewaretoken': ['EPcXE2lalPHZRloh2hof95AvEeRunXoRDt1xfd3HiXm0RwLetQcyzLo2QoZeYbUS'], 'user_type': ['student'], 'name': ['mst. Nipa Khatun'], 'email': ['h1254@gmail.com'], 'phone': ['01313541456'], 'roll': ['2431006'], 'library_card_no': ['2536'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['1'], 'password': ['12345678'], 'password_confirmation': ['12345678']}>
+sumon wrong
+<QueryDict: {'csrfmiddlewaretoken': ['sKFShyJJhzSGvXGbEvmfz1uoi3nXkgTKrousSJrgeHxHv83854ayZHiVudvHVupL'], 'user_type': ['student'], 'name': ['Umme Habiba'], 'email': ['k1254@gmail.com'], 'phone': ['01333485095'], 'roll': ['242292'], 'library_card_no': ['5624'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['30'], 'password': ['12345678h'], 'password_confirmation': ['12345678h']}>
+sumon hello
+{'name': 'Umme Habiba', 'phone': '01333485095', 'user_type': 'student', 'email_is_verified': False}
+Student Profile
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+<QueryDict: {'csrfmiddlewaretoken': ['28NM3RtoR6rlTn9ilU2xkR8z5xtIg9jvnzN5TJZHtuW1xzssTeMdxen6HnYyIBQ9'], 'user_type': ['student'], 'name': ['Miftahul Jannat'], 'email': ['fm748152@gmail.com'], 'phone': ['01308030475'], 'roll': ['2431009'], 'library_card_no': ['5624'], 'session': ['2023-24'], 'service_id': [''], 'designation': ['1'], 'department': ['32'], 'password': ['12345678'], 'password_confirmation': ['12345678']}>
+sumon hello
+{'name': 'Miftahul Jannat', 'phone': '01308030475', 'user_type': 'student', 'email_is_verified': False}
+Student Profile
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+[UID:1147][2921495] Child process with pid: 2921513 was killed by signal: 15, core dumped: no
+/home/gmrwcedubd/virtualenv/library2/3.9/lib/python3.9/site-packages/django/contrib/admin/options.py:802: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'accounts.models.CustomUser'> QuerySet.
+  return self.paginator(queryset, per_page, orphans, allow_empty_first_page)
+<QueryDict: {'csrfmiddlewaretoken': ['N3EAbr5FkxgsgGo6Ovoc0ZeN0WsoNIaTjP3vbuvzfXsU1PVNmJ47XVA02WQZZjqs'], 'user_type': ['student'], 'name': ['Mst. Sathi Akter'], 'email': ['hm1988ru@gmail.com'], 'phone': ['01313541456'], 'roll': ['242449'], 'library_card_no': ['3655'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['33'], 'password': ['123456'], 'password_confirmation': ['123456']}>
+sumon wrong
+<QueryDict: {'csrfmiddlewaretoken': ['AcLfrY3pKKnEMTsBnDc6SjA8SegzZACA6Yaar1tjFaz6x2ZiVRS1PfWlUeEabbS9'], 'user_type': ['student'], 'name': ['mst sathi akter'], 'email': ['hkdhk@gmail.com'], 'phone': ['01756984265'], 'roll': ['242449'], 'library_card_no': ['4566'], 'session': ['2024-25'], 'service_id': [''], 'designation': ['1'], 'department': ['33'], 'password': ['123456'], 'password_confirmation': ['123456']}>
+sumon hello
+{'name': 'mst sathi akter', 'phone': '01756984265', 'user_type': 'student', 'email_is_verified': False}
+Student Profile
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][3318241] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][3465993] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+<QueryDict: {'csrfmiddlewaretoken': ['LADmoRYb4gtTCtOdHWA4rXuVnjmVKCbvcVWyog34ViD9DrnnwBro9JJxr1hrvmFX'], 'user_type': ['student'], 'name': ['Shanto'], 'email': ['sansanto860@gmail.com'], 'phone': ['01319298619'], 'roll': [''], 'library_card_no': ['100'], 'session': ['2018-19'], 'service_id': [''], 'designation': ['1'], 'department': ['1'], 'password': ['SkbappY600'], 'password_confirmation': ['SkbappY600']}>
+sumon hello
+{'name': 'Shanto', 'phone': '01319298619', 'user_type': 'student', 'email_is_verified': False}
+<QueryDict: {'csrfmiddlewaretoken': ['LADmoRYb4gtTCtOdHWA4rXuVnjmVKCbvcVWyog34ViD9DrnnwBro9JJxr1hrvmFX'], 'user_type': ['student'], 'name': ['Shanto'], 'email': ['sansanto860@gmail.com'], 'phone': ['01319298619'], 'roll': [''], 'library_card_no': ['100'], 'session': ['2018-19'], 'service_id': [''], 'designation': ['1'], 'department': ['1'], 'password': ['SkbappY600'], 'password_confirmation': ['SkbappY600']}>
+sumon wrong
+[UID:1147][1607875] Child process with pid: 1608344 was killed by signal: 15, core dumped: no
+[UID:1147][1630244] Child process with pid: 1630503 was killed by signal: 15, core dumped: no
+[UID:1147][899692] Child process with pid: 899717 was killed by signal: 15, core dumped: no
+[UID:1147][899697] Child process with pid: 899734 was killed by signal: 15, core dumped: no
+[UID:1147][899697] Child process with pid: 899735 was killed by signal: 15, core dumped: no
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 2, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 6, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 6, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 6, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 8, please increase LSAPI_CHILDREN.
+[UID:1147][368572] Reached max children process limit: 6, extra: 2, current: 8, busy: 7, please increase LSAPI_CHILDREN.
+[UID:1147][1428624] Child process with pid: 1428681 was killed by signal: 15, core dumped: no
+[UID:1147][3529904] packetLen < 0
+[UID:1147][3531488] packetLen < 0
+[UID:1147][3531488] packetLen < 0
+<QueryDict: {'csrfmiddlewaretoken': ['9qulOolRA4UK4FDzSgtlQz3VBWNmtYaZT0fAHiQTj3qQhBkzcty4r0lQ8F1GrcFM'], 'user_type': ['teacher'], 'name': ['mahrul'], 'email': ['chellsello21@gmail.com'], 'phone': ['09437577451'], 'roll': ['12'], 'library_card_no': ['123'], 'session': ['2018-19'], 'service_id': ['12331'], 'designation': ['Principle'], 'department': ['12'], 'password': ['Adminqwe@12354'], 'password_confirmation': ['Adminqwe@12354']}>
+sumon hello
+{'name': 'mahrul', 'phone': '09437577451', 'user_type': 'teacher', 'email_is_verified': False}
+<QueryDict: {'csrfmiddlewaretoken': ['apaSQzF9Y0uVOwnnbWkqueE05kKOjqBrUZV7JtabHZ011s4nv9p95FWVC3Y8hE6e'], 'user_type': ['teacher'], 'name': ['adminqwe'], 'email': ['hixob83579@dxirl.com'], 'phone': ['08797675435'], 'roll': ['24'], 'library_card_no': [''], 'session': ['2018-19'], 'service_id': ['23456'], 'designation': ['Teacher'], 'department': ['1'], 'password': ['adminqwe'], 'password_confirmation': ['adminqwe']}>
+sumon hello
+{'name': 'adminqwe', 'phone': '08797675435', 'user_type': 'teacher', 'email_is_verified': False}
+<QueryDict: {'csrfmiddlewaretoken': ['M2Ubom4g44r4BX1AzvMh3ACOW1IgAJaVwCFqhgziN3XaOTIATIR0E1UJtKWAyXFI'], 'user_type': ['teacher'], 'name': ['adminqew'], 'email': ['hixob83579@dxirl.com'], 'phone': ['08797675435'], 'roll': [''], 'library_card_no': [''], 'session': ['2018-19'], 'service_id': ['23456'], 'designation': ['Teacher'], 'department': ['22'], 'password': ['Adminqwe@12354'], 'password_confirmation': ['Adminqwe@12354']}>
+sumon wrong
+[UID:1147][2990127] Child process with pid: 2991593 was killed by signal: 15, core dumped: no
+None
+None
+<QueryDict: {'csrfmiddlewaretoken': ['bgrcJJ3XjCXrnvbGB0UmGf042qkGx1qB0IcLTZqwhCDaac71IVRYjmPKZYKLWlx4'], 'user_type': ['teacher'], 'name': ['alamshop'], 'email': ['alam101@gmail.com'], 'phone': ['01812345678'], 'roll': ['1111'], 'library_card_no': ['1111'], 'session': ['2018-19'], 'service_id': ['1111'], 'designation': ['1'], 'department': ['3'], 'password': ['01812345678'], 'password_confirmation': ['01812345678']}>
+sumon hello
+{'name': 'alamshop', 'phone': '01812345678', 'user_type': 'teacher', 'email_is_verified': False}

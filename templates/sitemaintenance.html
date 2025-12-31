@@ -1,0 +1,12 @@
+{% load static %}
+<img style="margin-left:45%;float:center" src="{% static 'images/gmrwc_logo.png' %}" width="120px" height="120px">
+<h1 align="center">Site is under Construction <button><a  href="{% url 'admin:index' %}" > Admin panel </a>  </button> <button><a  href="{% url 'frontpage' %}" > Test Site </a>  </button></h1>
+ 
+
+
+{% for author in authors %}
+{% if author.image %}
+    <img align="center" style="float:center" src="{{author.image.url}}" width="30px" height="30px">
+{% endif %}
+
+{%endfor%}
